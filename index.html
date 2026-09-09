@@ -1,0 +1,1948 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+  <title>Sổ tay số ATTP phường Tùng Thiện - Tra cứu thủ tục theo mặt hàng</title>
+  <meta name="description" content="Hệ thống Sổ tay số An toàn thực phẩm phường Tùng Thiện - Hướng dẫn tra cứu thủ tục hành chính, cam kết ATTP, GCN đủ điều kiện và tự công bố sản phẩm theo Quyết định 53/2025/QĐ-UBND.">
+  <meta name="theme-color" content="#0e375d">
+  <meta property="og:title" content="Sổ tay số ATTP phường Tùng Thiện">
+  <meta property="og:description" content="Tra cứu thủ tục ATTP chuẩn xác, nhanh chóng theo mặt hàng và loại hình hoạt động cơ sở.">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #0e375d;
+      --primary-hover: #164e82;
+      --primary-light: #f0f6fc;
+      --primary-border: #bfdbfe;
+      
+      --accent-green: #059669;
+      --accent-green-hover: #047857;
+      --accent-green-light: #ecfdf5;
+      --accent-green-border: #a7f3d0;
+      
+      --accent-blue: #2563eb;
+      --accent-blue-hover: #1d4ed8;
+      --accent-blue-light: #eff6ff;
+      --accent-blue-border: #bfdbfe;
+      
+      --accent-amber: #d97706;
+      --accent-amber-light: #fffbeb;
+      --accent-amber-border: #fde68a;
+      
+      --accent-red: #dc2626;
+      --accent-red-light: #fef2f2;
+      --accent-red-border: #fecaca;
+      
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --text-light: #64748b;
+      
+      --bg: #f8fafc;
+      --card-bg: #ffffff;
+      --border-color: #e2e8f0;
+      --border-focus: #3b82f6;
+      
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --radius-full: 9999px;
+      
+      --shadow-xs: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+      --shadow-sm: 0 1px 3px 0 rgb(0 0 0 / 0.08), 0 1px 2px -1px rgb(0 0 0 / 0.08);
+      --shadow-md: 0 4px 12px -2px rgb(0 0 0 / 0.08), 0 2px 6px -2px rgb(0 0 0 / 0.04);
+      --shadow-lg: 0 10px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.06);
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      margin: 0;
+      background: var(--bg);
+      color: var(--text-main);
+      line-height: 1.55;
+      font-size: 15px;
+    }
+
+    /* Container */
+    .app-container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 16px 14px 40px;
+    }
+
+    /* Header & Branding */
+    header.header {
+      background: linear-gradient(135deg, #0e375d 0%, #1e4f7e 100%);
+      color: #ffffff;
+      border-radius: var(--radius-lg);
+      padding: 22px 20px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow-md);
+      position: relative;
+      overflow: hidden;
+    }
+    header.header::after {
+      content: "";
+      position: absolute;
+      top: -40%;
+      right: -10%;
+      width: 260px;
+      height: 260px;
+      background: radial-gradient(circle, rgba(255,255,255,0.12) 0%, transparent 70%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    .header-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.18);
+      backdrop-filter: blur(8px);
+      padding: 4px 12px;
+      border-radius: var(--radius-full);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      margin-bottom: 8px;
+    }
+    .header h1 {
+      font-size: 24px;
+      font-weight: 800;
+      margin: 0 0 6px;
+      line-height: 1.25;
+      color: #ffffff;
+      text-shadow: 0 1px 2px rgba(0,0,0,0.15);
+    }
+    .header-sub {
+      font-size: 13.5px;
+      color: #e2e8f0;
+      margin: 0;
+      font-weight: 400;
+      line-height: 1.4;
+    }
+
+    /* Cards / Boxes */
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      margin: 12px 0;
+      box-shadow: var(--shadow-xs);
+      transition: box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+    .card:hover {
+      box-shadow: var(--shadow-sm);
+    }
+    .card.notice {
+      border-left: 5px solid var(--accent-amber);
+      background: var(--accent-amber-light);
+      border-color: var(--accent-amber-border);
+    }
+    .card.good {
+      border-left: 5px solid var(--accent-green);
+      background: var(--accent-green-light);
+      border-color: var(--accent-green-border);
+    }
+    .card.blue {
+      border-left: 5px solid var(--accent-blue);
+      background: var(--accent-blue-light);
+      border-color: var(--accent-blue-border);
+    }
+    .card.danger {
+      border-left: 5px solid var(--accent-red);
+      background: var(--accent-red-light);
+      border-color: var(--accent-red-border);
+    }
+
+    /* Hotlines Card */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-top: 10px;
+    }
+    .contact-item {
+      background: #ffffff;
+      padding: 10px 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-color);
+      font-size: 13.5px;
+    }
+    .contact-item a {
+      color: var(--accent-blue);
+      font-weight: 700;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      margin-top: 3px;
+    }
+    .contact-item a:hover {
+      text-decoration: underline;
+    }
+
+    /* Sticky Navigation */
+    nav.main-nav {
+      display: flex;
+      gap: 8px;
+      position: sticky;
+      top: 0;
+      background: rgba(248, 250, 252, 0.94);
+      backdrop-filter: blur(12px);
+      padding: 10px 0;
+      z-index: 50;
+      border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+      margin-bottom: 14px;
+    }
+    nav.main-nav button {
+      flex: 1;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 10px 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-color);
+      background: #ffffff;
+      color: var(--text-muted);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+    nav.main-nav button:hover {
+      color: var(--primary);
+      border-color: var(--primary-border);
+      background: var(--primary-light);
+    }
+    nav.main-nav button.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+      box-shadow: 0 2px 6px rgba(14, 55, 93, 0.25);
+    }
+
+    /* Tabs */
+    section.tab { display: none; min-height: 80vh; }
+    section.tab.active { display: block; animation: fadeIn 0.2s ease-in-out; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(2px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Step Headers */
+    .step-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 20px 0 10px;
+    }
+    .step-badge {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 15px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 2px 4px rgba(14, 55, 93, 0.2);
+    }
+    .step-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--primary);
+      margin: 0;
+    }
+
+    /* Search & Filter Toolbar */
+    .search-toolbar {
+      position: relative;
+      margin-bottom: 10px;
+    }
+    .search-toolbar input {
+      width: 100%;
+      padding: 12px 40px 12px 40px;
+      font-size: 15px;
+      border: 1.5px solid var(--border-color);
+      border-radius: var(--radius-md);
+      background: #ffffff;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    .search-toolbar input:focus {
+      outline: none;
+      border-color: var(--border-focus);
+      box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+    }
+    .search-icon {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-light);
+      pointer-events: none;
+    }
+    .search-clear {
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: #e2e8f0;
+      border: 0;
+      border-radius: 50%;
+      width: 22px;
+      height: 22px;
+      font-size: 12px;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      color: var(--text-muted);
+    }
+
+    /* Quick Filter Pills */
+    .filter-pills {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding-bottom: 8px;
+      margin-bottom: 8px;
+      scrollbar-width: thin;
+    }
+    .filter-pill {
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--border-color);
+      background: #ffffff;
+      color: var(--text-muted);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+      flex-shrink: 0;
+    }
+    .filter-pill:hover {
+      background: var(--primary-light);
+      border-color: var(--primary-border);
+      color: var(--primary);
+    }
+    .filter-pill.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    /* Selected Chips Bar */
+    .selected-bar {
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      border-radius: var(--radius-md);
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      font-size: 13.5px;
+    }
+    .selected-bar-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+    }
+    .selected-bar-header b {
+      color: var(--primary);
+    }
+    .btn-reset-selection {
+      background: none;
+      border: none;
+      color: var(--accent-red);
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+    .btn-reset-selection:hover {
+      background: var(--accent-red-light);
+    }
+    .chips-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: var(--radius-full);
+      padding: 3px 8px 3px 10px;
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--text-main);
+      box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+    }
+    .chip-remove {
+      cursor: pointer;
+      color: var(--text-light);
+      font-weight: 700;
+      font-size: 14px;
+      border-radius: 50%;
+      width: 16px;
+      height: 16px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: color 0.15s;
+    }
+    .chip-remove:hover {
+      color: var(--accent-red);
+    }
+
+    /* Products Grid */
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+    .sector-header {
+      grid-column: 1 / -1;
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--primary);
+      background: #eef4f9;
+      border-left: 4px solid var(--primary);
+      padding: 8px 12px;
+      border-radius: 6px;
+      margin: 12px 0 4px;
+      line-height: 1.35;
+    }
+    .product-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      background: #ffffff;
+      border: 1.5px solid var(--border-color);
+      border-radius: var(--radius-sm);
+      padding: 10px 10px;
+      cursor: pointer;
+      font-size: 13.5px;
+      line-height: 1.35;
+      min-height: 58px;
+      transition: all 0.15s ease;
+      user-select: none;
+    }
+    .product-card:hover {
+      border-color: #94a3b8;
+      background: #f8fafc;
+    }
+    .product-card:has(input:checked) {
+      border-color: var(--accent-green);
+      background: var(--accent-green-light);
+      box-shadow: 0 2px 4px rgba(5, 150, 105, 0.1);
+    }
+    .product-card input[type="checkbox"] {
+      margin-top: 3px;
+      width: 17px;
+      height: 17px;
+      accent-color: var(--accent-green);
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+    .prod-num {
+      font-weight: 800;
+      color: var(--accent-blue);
+      font-size: 12.5px;
+      min-width: 18px;
+      flex-shrink: 0;
+    }
+    .prod-title {
+      font-weight: 600;
+      color: var(--text-main);
+      display: block;
+      margin-bottom: 2px;
+    }
+    .prod-desc {
+      font-size: 12px;
+      color: var(--text-muted);
+      display: block;
+      font-weight: 400;
+      line-height: 1.3;
+    }
+
+    /* Form Inputs & Controls */
+    .form-group {
+      margin-bottom: 14px;
+    }
+    label.form-label {
+      display: block;
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--primary);
+      margin-bottom: 6px;
+    }
+    select.form-select, input.form-input {
+      width: 100%;
+      padding: 11px 12px;
+      font-size: 14.5px;
+      font-family: inherit;
+      border: 1.5px solid #cbd5e1;
+      border-radius: var(--radius-sm);
+      background: #ffffff;
+      color: var(--text-main);
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    select.form-select:focus, input.form-input:focus {
+      outline: none;
+      border-color: var(--border-focus);
+      box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+    }
+    .field-hint {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      margin-top: 5px;
+      line-height: 1.35;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      font-family: inherit;
+      font-size: 14.5px;
+      font-weight: 700;
+      padding: 11px 18px;
+      border-radius: var(--radius-sm);
+      border: 0;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      text-align: center;
+    }
+    .btn.primary {
+      background: var(--primary);
+      color: #ffffff;
+      box-shadow: var(--shadow-sm);
+    }
+    .btn.primary:hover {
+      background: var(--primary-hover);
+      box-shadow: var(--shadow-md);
+    }
+    .btn.green {
+      background: var(--accent-green);
+      color: #ffffff;
+    }
+    .btn.green:hover {
+      background: var(--accent-green-hover);
+    }
+    .btn.blue {
+      background: var(--accent-blue);
+      color: #ffffff;
+    }
+    .btn.blue:hover {
+      background: var(--accent-blue-hover);
+    }
+    .btn.secondary {
+      background: #e2e8f0;
+      color: #334155;
+    }
+    .btn.secondary:hover {
+      background: #cbd5e1;
+    }
+    .btn-action-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 18px;
+    }
+
+    /* Result Section */
+    #result {
+      margin-top: 20px;
+    }
+    .result-box {
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      border: 2px solid var(--border-color);
+      box-shadow: var(--shadow-md);
+      background: #ffffff;
+      animation: fadeIn 0.3s ease;
+    }
+    .result-box.good {
+      border-color: var(--accent-green);
+      background: linear-gradient(180deg, #ffffff 0%, var(--accent-green-light) 100%);
+    }
+    .result-box.notice {
+      border-color: var(--accent-amber);
+      background: linear-gradient(180deg, #ffffff 0%, var(--accent-amber-light) 100%);
+    }
+    .result-box.blue {
+      border-color: var(--accent-blue);
+      background: linear-gradient(180deg, #ffffff 0%, var(--accent-blue-light) 100%);
+    }
+    .result-box.danger {
+      border-color: var(--accent-red);
+      background: linear-gradient(180deg, #ffffff 0%, var(--accent-red-light) 100%);
+    }
+
+    .result-badge-title {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      line-height: 1.25;
+    }
+    .tag-pill {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: var(--radius-full);
+      font-size: 13px;
+      font-weight: 600;
+      background: #e2e8f0;
+      color: #1e293b;
+      margin: 2px 4px 2px 0;
+    }
+
+    .two-cols {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin: 14px 0;
+    }
+    .doc-card {
+      background: #ffffff;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-sm);
+      padding: 14px;
+    }
+    .doc-card.docA {
+      border-top: 4px solid var(--accent-blue);
+    }
+    .doc-card.docB {
+      border-top: 4px solid var(--accent-green);
+    }
+    .doc-card h3 {
+      font-size: 15px;
+      font-weight: 800;
+      margin: 0 0 8px;
+      color: var(--primary);
+    }
+    ul.doc-list {
+      margin: 0;
+      padding-left: 20px;
+      font-size: 13.5px;
+      line-height: 1.45;
+    }
+    ul.doc-list li {
+      margin: 6px 0;
+    }
+
+    /* Form Cards in Tab 2 */
+    .form-item-card {
+      background: #ffffff;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      margin-bottom: 12px;
+      box-shadow: var(--shadow-xs);
+    }
+    .form-item-card h3 {
+      font-size: 16px;
+      font-weight: 800;
+      margin: 0 0 6px;
+      color: var(--primary);
+    }
+    .form-item-card p {
+      font-size: 13.5px;
+      color: var(--text-muted);
+      margin: 4px 0 10px;
+      line-height: 1.4;
+    }
+
+    /* Toast Notification */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(100px);
+      background: #0f172a;
+      color: #ffffff;
+      padding: 12px 20px;
+      border-radius: var(--radius-full);
+      font-size: 14px;
+      font-weight: 600;
+      box-shadow: var(--shadow-lg);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      opacity: 0;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      z-index: 1000;
+      pointer-events: none;
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .hidden { display: none !important; }
+
+    /* Print Optimization */
+    @media print {
+      body { background: #ffffff; color: #000000; font-size: 13px; }
+      nav.main-nav, .no-print, .step-header, .panel, header.header::after { display: none !important; }
+      .app-container { max-width: 100% !important; padding: 0 !important; }
+      header.header { background: none; color: #000000; border: none; padding: 0 0 10px; margin-bottom: 10px; border-bottom: 2px solid #000000; }
+      header.header h1 { color: #000000; font-size: 20px; }
+      .header-sub, .header-badge { color: #333333; }
+      .result-box { border: 1px solid #000000 !important; box-shadow: none !important; padding: 10px !important; }
+      .two-cols { grid-template-columns: 1fr 1fr; gap: 10px; }
+      .btn { display: none !important; }
+    }
+
+    /* Mobile Responsive */
+    @media (max-width: 768px) {
+      .app-container { padding: 10px 8px 30px; }
+      header.header { padding: 18px 14px; border-radius: var(--radius-md); }
+      header.header h1 { font-size: 20px; }
+      .product-grid { grid-template-columns: 1fr; gap: 6px; }
+      .two-cols, .contact-grid { grid-template-columns: 1fr; }
+      nav.main-nav button { font-size: 13px; padding: 9px 8px; }
+      .btn { width: 100%; margin-bottom: 6px; }
+      .btn-action-bar { flex-direction: column; }
+    }
+
+    @media (max-width: 480px) {
+      header.header h1 { font-size: 18px; }
+      .header-sub { font-size: 12.5px; }
+      nav.main-nav { gap: 4px; padding: 6px 0; }
+      nav.main-nav button { font-size: 12px; padding: 8px 4px; gap: 3px; }
+      .step-title { font-size: 16px; }
+      .step-badge { width: 28px; height: 28px; font-size: 13px; }
+      .card { padding: 12px; }
+      .result-box { padding: 14px; }
+      .result-badge-title { font-size: 17px; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="app-container">
+  <!-- Header -->
+  <header class="header">
+    <div class="header-badge">🏛️ UBND PHƯỜNG TÙNG THIỆN • TP HÀ NỘI</div>
+    <h1>Sổ tay số An toàn thực phẩm</h1>
+    <p class="header-sub">Hệ thống tra cứu thẩm quyền, thủ tục hành chính, cam kết ATTP & tự công bố theo Quyết định 53/2025/QĐ-UBND</p>
+  </header>
+
+  <!-- Notice & Contact Cards -->
+  <div class="card good">
+    <b>💡 Hướng dẫn nhanh:</b> Chọn <b>một hoặc nhiều mặt hàng</b> ở Bước 1 ➔ Chọn <b>cách cơ sở hoạt động & tư cách</b> ở Bước 2 ➔ Bấm <b>Xác định việc cần làm</b>. Hệ thống sẽ trả ra: <b>Ngành quản lý ➔ Cam kết / GCN / Miễn cấp ➔ Cơ quan giải quyết ➔ Hồ sơ phải nộp & Hồ sơ lưu ➔ Biểu mẫu tải về</b>.
+  </div>
+
+  <div class="card notice">
+    <b>📌 Nguyên tắc "Nộp đúng - Lưu đủ":</b> Chỉ các giấy tờ ở mục <b>PHẢI GỬI/NỘP</b> là thành phần hồ sơ hành chính. Các tài liệu ở mục <b>LƯU TẠI CƠ SỞ</b> phục vụ duy trì điều kiện thực tế, truy xuất nguồn gốc và hậu kiểm; <u>không tự ý yêu cầu cơ sở nộp kèm hồ sơ</u>.
+  </div>
+
+  <div class="card blue">
+    <b>📞 Đầu mối hỗ trợ chuyên môn phường Tùng Thiện:</b>
+    <div class="contact-grid">
+      <div class="contact-item">
+        Phòng Kinh tế, Hạ tầng & Đô thị<br>
+        <b>Đ/c Bùi Hồng Hà - Phó trưởng phòng</b><br>
+        <a href="tel:0986050942">📱 0986.050.942 (Gọi ngay)</a>
+      </div>
+      <div class="contact-item">
+        Phòng Kinh tế, Hạ tầng & Đô thị<br>
+        <b>Đ/c Nguyễn Thị Hương Ly - Chuyên viên</b><br>
+        <a href="tel:0975201489">📱 0975.201.489 (Gọi ngay)</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <nav class="main-nav no-print">
+    <button id="tabBtn-lookup" class="active" onclick="switchTab('lookup')">🔍 Tra cứu thủ tục</button>
+    <button id="tabBtn-forms" onclick="switchTab('forms')">📄 Biểu mẫu tải về</button>
+    <button id="tabBtn-about" onclick="switchTab('about')">⚖️ Căn cứ & Lưu ý</button>
+  </nav>
+
+  <!-- TAB 1: TRA CỨU THỦ TỤC -->
+  <section id="lookup" class="tab active">
+    <!-- Step 1 -->
+    <div class="step-header">
+      <span class="step-badge">1</span>
+      <h2 class="step-title">Chọn mặt hàng sản xuất, kinh doanh</h2>
+    </div>
+
+    <div class="card panel">
+      <!-- Search & Filters -->
+      <div class="search-toolbar">
+        <span class="search-icon">🔍</span>
+        <input id="searchProduct" type="text" placeholder="Gõ tìm nhanh: giò chả, thịt, rau, bún, bánh mì, rượu, sữa..." oninput="handleSearchInput()">
+        <button id="searchClearBtn" class="search-clear" onclick="clearSearch()" title="Xóa tìm kiếm">✕</button>
+      </div>
+
+      <!-- Filter Pills -->
+      <div class="filter-pills">
+        <button class="filter-pill active" onclick="setFilterSector('all', this)">Tất cả (42)</button>
+        <button class="filter-pill" onclick="setFilterSector('agri', this)">🌾 Nông nghiệp & MT (25)</button>
+        <button class="filter-pill" onclick="setFilterSector('trade', this)">🏭 Công Thương (11)</button>
+        <button class="filter-pill" onclick="setFilterSector('health', this)">🏥 Y tế (5)</button>
+        <button class="filter-pill" onclick="setFilterSector('mixed', this)">🏪 Cơ sở hỗn hợp (1)</button>
+      </div>
+
+      <!-- Selected Chips Summary -->
+      <div id="selectedBar" class="selected-bar hidden">
+        <div class="selected-bar-header">
+          <span>Đã chọn: <b id="selectedCountText">0 mặt hàng</b></span>
+          <button class="btn-reset-selection" onclick="resetSelectedProducts()">✕ Xóa tất cả</button>
+        </div>
+        <div id="selectedChips" class="chips-container"></div>
+      </div>
+
+      <!-- Products Grid -->
+      <div id="productList" class="product-grid"></div>
+    </div>
+
+    <!-- Step 2 -->
+    <div class="step-header">
+      <span class="step-badge">2</span>
+      <h2 class="step-title">Chọn cách cơ sở đang hoạt động</h2>
+    </div>
+
+    <div class="card panel">
+      <div class="form-group">
+        <label class="form-label">Hoạt động thực tế của cơ sở</label>
+        <select id="activity" class="form-select">
+          <option value="">-- Chọn đúng loại hình hoạt động --</option>
+          <option value="small_initial">Sản xuất ban đầu nhỏ lẻ (trồng trọt, chăn nuôi, thu hái, đánh bắt...)</option>
+          <option value="no_fixed">Sản xuất, kinh doanh thực phẩm không có địa điểm cố định</option>
+          <option value="small_pre">Sơ chế nhỏ lẻ (rửa, gọt, pha cắt... không chế biến tạo sản phẩm mới)</option>
+          <option value="small_retail">Kinh doanh thực phẩm nhỏ lẻ (bán lẻ tại sạp chợ, cửa hàng nhỏ)</option>
+          <option value="packaged_retail">Chỉ kinh doanh thực phẩm bao gói sẵn của nhà sản xuất khác</option>
+          <option value="fixed_prod">Sản xuất/chế biến tại địa điểm cố định (làm giò/chả, nem, mắm, bún, giò lụa...) - không thuộc nhóm miễn</option>
+          <option value="fixed_business">Kinh doanh tại địa điểm cố định, không thuộc nhỏ lẻ và không chỉ bán bao gói sẵn</option>
+          <option value="fixed_both">Vừa sản xuất/chế biến vừa kinh doanh tại cơ sở cố định</option>
+          <option value="unclear">Tôi chưa xác định được loại hình</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">Tư cách pháp lý của cơ sở</label>
+        <select id="entityType" class="form-select" onchange="syncRegIssuer()">
+          <option value="">-- Chọn tư cách pháp lý --</option>
+          <option value="enterprise">Doanh nghiệp / Tổ chức kinh tế có đăng ký doanh nghiệp hoặc đầu tư</option>
+          <option value="coop">Hợp tác xã / Liên hiệp HTX</option>
+          <option value="household">Hộ kinh doanh (có Giấy chứng nhận ĐKKD do UBND cấp huyện/xã cấp)</option>
+          <option value="individual">Cá nhân / Cơ sở được pháp luật cho phép không phải đăng ký kinh doanh</option>
+          <option value="unknown">Không rõ</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">Cơ quan cấp giấy đăng ký kinh doanh / đầu tư (nếu có)</label>
+        <select id="regIssuer" class="form-select">
+          <option value="unknown">Chưa xác định</option>
+          <option value="city">Cấp Thành phố / Sở Kế hoạch & Đầu tư cấp</option>
+          <option value="commune">UBND xã/phường cấp</option>
+          <option value="olddistrict">UBND huyện cấp trước ngày 01/7/2025</option>
+          <option value="none">Không thuộc diện phải đăng ký kinh doanh</option>
+        </select>
+        <div class="field-hint">Dùng để phân định thẩm quyền cấp <b>GCN ngành Nông nghiệp và Môi trường</b> (Sở NN&MT hay UBND phường Tùng Thiện theo phân cấp).</div>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">Cơ sở có chứng chỉ GMP / HACCP / ISO 22000 / IFS / BRC / FSSC 22000 còn hiệu lực?</label>
+        <select id="cert" class="form-select">
+          <option value="no">Không có</option>
+          <option value="yes">Có chứng nhận hệ thống quản lý an toàn thực phẩm còn hiệu lực</option>
+          <option value="unknown">Không rõ</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">Số địa điểm sản xuất / kinh doanh thực phẩm trên địa bàn Hà Nội</label>
+        <select id="places" class="form-select">
+          <option value="one">Chỉ tại 01 xã/phường (trên địa bàn phường Tùng Thiện)</option>
+          <option value="multi">Từ 02 xã/phường trở lên</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">Cơ sở có sản xuất/đặt gia công/đứng tên chịu trách nhiệm đưa thực phẩm đã qua chế biến bao gói sẵn mang tên/nhãn của mình ra thị trường?</label>
+        <select id="ownpack" class="form-select">
+          <option value="no">Không - Chỉ mua hàng của nhà sản xuất khác về bán lẻ</option>
+          <option value="yes">Có (thuộc diện xem xét Tự công bố sản phẩm theo NĐ 15/2018/NĐ-CP)</option>
+          <option value="unknown">Không rõ</option>
+        </select>
+      </div>
+
+      <!-- Mixed Options -->
+      <div id="mixedOptions" class="card notice hidden">
+        <b>⚠️ Cơ sở có mặt hàng thuộc từ 02 ngành quản lý trở lên:</b>
+        <div class="form-group" style="margin-top:8px">
+          <label class="form-label">Nếu cơ sở chỉ sản xuất nhiều nhóm: nhóm nào có sản lượng lớn nhất?</label>
+          <select id="mixedLargest" class="form-select">
+            <option value="unknown">Chưa xác định</option>
+            <option value="agri">Ngành Nông nghiệp và Môi trường</option>
+            <option value="trade">Ngành Công Thương</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Nếu cơ sở vừa sản xuất vừa kinh doanh: cơ sở lựa chọn ngành nào để làm TTHC?</label>
+          <select id="mixedChoice" class="form-select">
+            <option value="unknown">Chưa lựa chọn</option>
+            <option value="agri">Ngành Nông nghiệp và Môi trường</option>
+            <option value="trade">Ngành Công Thương</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="btn-action-bar">
+        <button class="btn primary" style="flex:2; font-size:16px; padding:13px 20px" onclick="route()">✨ XÁC ĐỊNH VIỆC CẦN LÀM</button>
+        <button class="btn secondary" style="flex:1" onclick="resetLookup()">🔄 Làm lại</button>
+      </div>
+    </div>
+
+    <!-- Result Area -->
+    <div id="result"></div>
+  </section>
+
+  <!-- TAB 2: BIỂU MẪU TẢI VỀ -->
+  <section id="forms" class="tab">
+    <div class="step-header">
+      <span class="step-badge">📄</span>
+      <h2 class="step-title">Biểu mẫu hồ sơ ATTP tải về</h2>
+    </div>
+
+    <div class="card blue">
+      <b>💡 Hướng dẫn tải & sử dụng:</b> Bấm trực tiếp vào các nút tải để tải file Word (.docx) về máy. Sau đó điền thông tin, in và ký nộp theo quy định.
+    </div>
+
+    <!-- Form Cards List -->
+    <div class="form-item-card">
+      <div style="display:flex; justify-content:space-between; align-items:flex-start">
+        <h3>1. Bản cam kết ATTP - Ngành Công Thương</h3>
+        <span class="tag-pill" style="background:#e0f2fe; color:#0369a1">Công Thương</span>
+      </div>
+      <p>Áp dụng cho cơ sở kinh doanh, sản xuất nhỏ lẻ thuộc ngành Công Thương phân cấp cho UBND cấp xã/phường tiếp nhận.</p>
+      <div class="btn-action-bar" style="margin-top:8px">
+        <a class="btn green" download href="downloads/A0_Cam_ket_ATTP_Cong_Thuong_Tung_Thien.docx">📥 Tải mẫu Word (.docx)</a>
+        <a class="btn secondary" target="_blank" href="https://dichvucong.hanoi.gov.vn/congdan">🌐 Cổng DVC Hà Nội</a>
+      </div>
+    </div>
+
+    <div class="form-item-card">
+      <div style="display:flex; justify-content:space-between; align-items:flex-start">
+        <h3>2. Bản cam kết ATTP - Nông lâm thủy sản</h3>
+        <span class="tag-pill" style="background:#dcfce7; color:#15803d">Nông nghiệp & MT</span>
+      </div>
+      <p>Áp dụng cho 05 nhóm cơ sở không thuộc diện cấp GCN theo Thông tư 17/2018/TT-BNNPTNT. Lập 02 bản, ký định kỳ 03 năm/lần.</p>
+      <div class="btn-action-bar" style="margin-top:8px">
+        <a class="btn green" download href="downloads/A1_Cam_ket_ATTP_Nong_lam_thuy_san_Tung_Thien.docx">📥 Tải mẫu Word (.docx)</a>
+        <a class="btn secondary" target="_blank" href="https://dichvucong.hanoi.gov.vn/congdan">🌐 Cổng DVC Hà Nội</a>
+      </div>
+    </div>
+
+    <div class="form-item-card">
+      <div style="display:flex; justify-content:space-between; align-items:flex-start">
+        <h3>3. Hồ sơ cấp GCN - Nông lâm thủy sản</h3>
+        <span class="tag-pill" style="background:#dcfce7; color:#15803d">Mã TTHC: 2.001827</span>
+      </div>
+      <p>Áp dụng cho cơ sở sản xuất, chế biến tại địa điểm cố định thuộc ngành Nông nghiệp và Môi trường theo Thông tư 17/2025/TT-BNNMT.</p>
+      <div class="btn-action-bar" style="margin-top:8px">
+        <a class="btn blue" download href="downloads/A2_Don_de_nghi_cap_GCN_ATTP_Nong_lam_thuy_san.docx">📥 Tải Đơn đề nghị (Phụ lục I)</a>
+        <a class="btn blue" download href="downloads/A3_Ban_thuyet_minh_ATTP_Nong_lam_thuy_san.docx">📥 Tải Bản thuyết minh (Phụ lục II)</a>
+        <a class="btn secondary" target="_blank" rel="noopener" href="https://dichvucong.hanoi.gov.vn/congdan">🌐 Nộp hồ sơ trực tuyến (DVC)</a>
+      </div>
+    </div>
+
+    <div class="form-item-card">
+      <div style="display:flex; justify-content:space-between; align-items:flex-start">
+        <h3>4. Hồ sơ cấp GCN - Ngành Công Thương</h3>
+        <span class="tag-pill" style="background:#e0f2fe; color:#0369a1">Mã TTHC: 2.000591</span>
+      </div>
+      <p>Áp dụng cho cơ sở sản xuất, kinh doanh thuộc ngành Công Thương thuộc diện cấp GCN theo Quyết định 230.</p>
+      <div class="btn-action-bar" style="margin-top:8px">
+        <a class="btn blue" download href="downloads/B1_Mau_01a_Don_de_nghi_cap_GCN_ATTP_Cong_Thuong.docx">📥 Mẫu 01a (Đơn đề nghị)</a>
+        <a class="btn blue" download href="downloads/B2_Mau_02a_Thuyet_minh_co_so_SAN_XUAT_Cong_Thuong.docx">📥 Mẫu 02a (Thuyết minh Sản xuất)</a>
+        <a class="btn blue" download href="downloads/B3_Mau_02b_Thuyet_minh_co_so_KINH_DOANH_Cong_Thuong.docx">📥 Mẫu 02b (Thuyết minh Kinh doanh)</a>
+        <a class="btn secondary" download href="downloads/B4_Mau_04_Bao_cao_khac_phuc_Cong_Thuong.docx">📥 Mẫu 04 (Khắc phục)</a>
+      </div>
+    </div>
+
+    <div class="form-item-card">
+      <div style="display:flex; justify-content:space-between; align-items:flex-start">
+        <h3>5. Bản tự công bố sản phẩm (Mẫu số 01 - NĐ 15/2018/NĐ-CP)</h3>
+        <span class="tag-pill" style="background:#fef3c7; color:#b45309">Tự công bố</span>
+      </div>
+      <p>Dùng cho cơ sở sản xuất, đặt gia công hoặc đứng tên chịu trách nhiệm đưa thực phẩm đã qua chế biến bao gói sẵn ra thị trường.</p>
+      <div class="btn-action-bar" style="margin-top:8px">
+        <a class="btn blue" download href="downloads/D1_Mau_01_Ban_tu_cong_bo_san_pham_ND15.docx">📥 Tải Bản tự công bố (Mẫu 01)</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 3: CĂN CỨ VÀ LƯU Ý -->
+  <section id="about" class="tab">
+    <div class="step-header">
+      <span class="step-badge">⚖️</span>
+      <h2 class="step-title">Căn cứ pháp lý & Hướng dẫn phân cấp</h2>
+    </div>
+
+    <div class="card">
+      <ul style="padding-left: 20px; line-height: 1.6;">
+        <li><b>Quyết định 53/2025/QĐ-UBND của UBND TP Hà Nội:</b> Quy định phân công, phân cấp quản lý nhà nước về an toàn thực phẩm trên địa bàn thành phố Hà Nội.</li>
+        <li><b>Quyết định 230 về ủy quyền TTHC ngành Công Thương:</b> UBND cấp xã/phường cấp GCN cho cơ sở có địa điểm tại 01 xã/phường; Sở Công Thương giải quyết cơ sở có từ 02 xã/phường trở lên.</li>
+        <li><b>Quyết định và Phụ lục ủy quyền TTHC Nông nghiệp và Môi trường:</b> Cơ sở có đăng ký do cấp TP/Sở cấp thuộc Sở NN&MT; cơ sở có đăng ký do cấp xã/phường hoặc huyện cấp trước 01/7/2025 thuộc Chủ tịch UBND cấp xã giải quyết.</li>
+        <li><b>Nghị định 15/2018/NĐ-CP của Chính phủ:</b> Quy định chi tiết thi hành Luật An toàn thực phẩm; quy định các trường hợp miễn cấp GCN và thủ tục tự công bố sản phẩm.</li>
+        <li><b>Thông tư 17/2018/TT-BNNPTNT & TT 17/2024/TT-BNNPTNT:</b> Quy định phương thức quản lý điều kiện bảo đảm ATTP đối với cơ sở sản xuất, kinh doanh nông lâm thủy sản không thuộc diện cấp GCN (ký Cam kết 03 năm/lần).</li>
+        <li><b>Thông tư 17/2025/TT-BNNMT:</b> Quy định hồ sơ, trình tự cấp GCN an toàn thực phẩm nông lâm thủy sản (gồm 05 thành phần hồ sơ).</li>
+      </ul>
+    </div>
+
+    <div class="card blue">
+      <b>🏢 Địa chỉ tiếp nhận hồ sơ tại phường Tùng Thiện:</b><br>
+      Bộ phận Tiếp nhận và Trả kết quả TTHC - UBND phường Tùng Thiện<br>
+      📍 <b>Số 66 đường Thanh Mỹ, TDP Thủ Trung, phường Tùng Thiện, TP Hà Nội</b><br>
+      📞 Hotline chuyên môn: <b>0986.050.942</b> (Đ/c Hà) - <b>0975.201.489</b> (Đ/c Ly)
+    </div>
+  </section>
+</div>
+
+<!-- Toast notification -->
+<div id="toast" class="toast">✅ Đã sao chép tóm tắt kết quả vào bộ nhớ tạm!</div>
+
+<script>
+/* =========================================================
+   1. TAB SWITCHING (GLOBAL FUNCTION)
+   ========================================================= */
+function switchTab(tabId) {
+  const nav = document.querySelector('nav.main-nav');
+  const navTop = nav ? (nav.getBoundingClientRect().top + window.scrollY) : 0;
+  const wasScrolledPastNav = window.scrollY >= (navTop - 10);
+  const prevScroll = window.scrollY;
+
+  const tabs = document.querySelectorAll('.tab');
+  for (let i = 0; i < tabs.length; i++) {
+    tabs[i].classList.remove('active');
+  }
+  const buttons = document.querySelectorAll('nav.main-nav button');
+  for (let j = 0; j < buttons.length; j++) {
+    buttons[j].classList.remove('active');
+  }
+  
+  const targetTab = document.getElementById(tabId);
+  const targetBtn = document.getElementById('tabBtn-' + tabId);
+  if (targetTab) targetTab.classList.add('active');
+  if (targetBtn) targetBtn.classList.add('active');
+
+  if (wasScrolledPastNav && navTop > 0) {
+    window.scrollTo({ top: navTop, behavior: 'instant' });
+  } else {
+    window.scrollTo({ top: prevScroll, behavior: 'instant' });
+  }
+}
+window.switchTab = switchTab;
+
+/* =========================================================
+   2. DATA DEFINITIONS (PRESERVED 100% BUSINESS LOGIC)
+   ========================================================= */
+const products = [
+  {"id":"ngu_coc","name":"Ngũ cốc và ngũ cốc đã sơ chế, chế biến","display":"Ngũ cốc; ngũ cốc đã sơ chế/chế biến (xay xát, cắt, tách vỏ, tách cám, dạng mảnh, nảy mầm, xử lý nhiệt...); trừ bột, tinh bột và sản phẩm từ bột/tinh bột.","sector":"agri","keep":["Chứng từ/phiếu giao nhận nguồn hàng","Thông tin nhà cung cấp","Ngày nhập/lô hàng để truy xuất"]},
+  {"id":"thit_tuoi","name":"Thịt tươi, ướp đá, giữ mát, đông lạnh","display":"Thịt dạng tươi, ướp đá, giữ mát, đông lạnh (nguyên con, pha lọc, cắt lát, mảnh, xay, viên...).","sector":"agri","keep":["Hóa đơn/phiếu giao nhận hoặc chứng từ nguồn nguyên liệu/hàng hóa","Thông tin cơ sở giết mổ/nhà cung cấp","Giấy tờ kiểm soát thú y/kiểm soát giết mổ theo trường hợp áp dụng","Hồ sơ lô sản xuất nếu cơ sở tự sản xuất"]},
+  {"id":"phu_pham_thit","name":"Phụ phẩm ăn được của gia súc, gia cầm","display":"Phụ phẩm ăn được của gia súc, gia cầm: nội tạng, xương, chân, cổ, cánh, mỡ, máu...","sector":"agri","keep":["Hóa đơn/phiếu giao nhận hoặc chứng từ nguồn nguyên liệu/hàng hóa","Thông tin cơ sở giết mổ/nhà cung cấp","Giấy tờ kiểm soát thú y/kiểm soát giết mổ theo trường hợp áp dụng","Hồ sơ lô sản xuất nếu cơ sở tự sản xuất"]},
+  {"id":"gio_cha","name":"Sản phẩm chế biến/phối chế từ thịt; giò, chả, nem...","display":"Sản phẩm chế biến/phối chế từ thịt và phụ phẩm: khô, hun khói, đồ hộp, xử lý nhiệt, ướp muối; giò, chả, nem, lạp sườn, salami, xúc xích, giăm bông, pa-tê...; trừ sản phẩm dạng bánh thuộc Công Thương.","sector":"agri","keep":["Hóa đơn/phiếu giao nhận hoặc chứng từ nguồn nguyên liệu/hàng hóa","Thông tin cơ sở giết mổ/nhà cung cấp","Giấy tờ kiểm soát thú y/kiểm soát giết mổ theo trường hợp áp dụng","Hồ sơ lô sản xuất nếu cơ sở tự sản xuất"]},
+  {"id":"thuy_san_tuoi","name":"Thủy sản sống, tươi, ướp đá, bảo quản lạnh","display":"Thủy sản sống, tươi, ướp đá, bảo quản lạnh: nguyên con, sơ chế, fillet, xay, viên, cắt lát, bóc vỏ, cán mỏng...; gồm cá, tôm, cua và thủy sản khác.","sector":"agri","keep":["Chứng từ nguồn hàng/nguyên liệu","Thông tin nhà cung cấp","Tài liệu bảo quản lạnh/ướp đá nếu áp dụng","Hồ sơ truy xuất theo lô nếu có"]},
+  {"id":"phu_pham_thuy_san","name":"Phụ phẩm thủy sản dùng làm thực phẩm","display":"Phụ phẩm thủy sản dùng làm thực phẩm: da, vây, bóng, mỡ, gan, trứng... của các loài thủy sản.","sector":"agri","keep":["Chứng từ nguồn hàng/nguyên liệu","Thông tin nhà cung cấp","Tài liệu bảo quản lạnh/ướp đá nếu áp dụng","Hồ sơ truy xuất theo lô nếu có"]},
+  {"id":"thuy_san_che_bien","name":"Sản phẩm thủy sản chế biến/phối trộn","display":"Sản phẩm thủy sản chế biến/phụ phẩm chế biến: mắm, lên men, gia nhiệt, xông khói, khô, ướp muối, ngâm dầu, dịch chiết...; mỡ/dầu thủy sản; sản phẩm phối trộn với bột, sữa chế biến, dầu thực vật...; trừ sản phẩm dạng bánh thuộc Công Thương.","sector":"agri","keep":["Chứng từ nguồn hàng/nguyên liệu","Thông tin nhà cung cấp","Tài liệu bảo quản lạnh/ướp đá nếu áp dụng","Hồ sơ truy xuất theo lô nếu có"]},
+  {"id":"rong_tao","name":"Rong biển, tảo và sản phẩm từ rong biển, tảo","display":"Rong biển, tảo và các sản phẩm sản xuất từ rong biển, tảo dùng làm thực phẩm; trừ thực phẩm chức năng thuộc ngành Y tế.","sector":"agri","keep":["Chứng từ nguồn hàng/nguyên liệu","Thông tin nhà cung cấp","Tài liệu bảo quản lạnh/ướp đá nếu áp dụng","Hồ sơ truy xuất theo lô nếu có"]},
+  {"id":"rau_tuoi","name":"Rau, củ, quả tươi và sơ chế","display":"Rau, củ, quả tươi và sơ chế: cắt mảnh, tách vỏ, tách hạt, tách múi, xay...; trừ rau, củ, quả, hạt làm giống.","sector":"agri","keep":["Chứng từ/sổ mua hàng","Tên, địa chỉ, điện thoại nhà cung cấp","Ngày nhập/lô hàng","Tài liệu vệ sinh/nguồn nước nếu cơ sở có sơ chế"]},
+  {"id":"rau_che_bien","name":"Rau, củ, quả chế biến","display":"Rau, củ, quả chế biến: lên men, làm khô, xử lý nhiệt, dạng bột, đóng hộp, ngâm dấm/dầu/đường, bao bột, dịch chiết, nước ép...; trừ bánh, mứt, kẹo, ô mai và nước giải khát thuộc Công Thương.","sector":"agri","keep":["Chứng từ/sổ mua hàng","Tên, địa chỉ, điện thoại nhà cung cấp","Ngày nhập/lô hàng","Tài liệu vệ sinh/nguồn nước nếu cơ sở có sơ chế"]},
+  {"id":"trung","name":"Trứng và sản phẩm từ trứng","display":"Trứng; trứng đã sơ chế/chế biến (bóc vỏ, đông lạnh, nghiền bột, xử lý nhiệt, muối, ngâm ướp...); thực phẩm phối chế có chứa trứng/bột trứng; trừ bánh kẹo có trứng thuộc Công Thương.","sector":"agri","keep":["Chứng từ nguồn hàng","Thông tin nhà cung cấp","Ngày nhập/lô hàng","Điều kiện bảo quản"]},
+  {"id":"sua_tuoi","name":"Sữa tươi nguyên liệu","display":"Sữa tươi nguyên liệu.","sector":"agri","keep":["Chứng từ nguồn nguyên liệu","Thông tin nhà cung cấp","Điều kiện bảo quản lạnh","Hồ sơ lô hàng"]},
+  {"id":"mat_ong","name":"Mật ong và sản phẩm từ ong","display":"Mật ong nguyên chất/cô đặc/pha loãng; sáp ong, phấn hoa, sữa ong chúa; sản phẩm có chứa các thành phần này; trừ bánh, mứt, kẹo, đồ uống giải khát thuộc Công Thương và thực phẩm chức năng/dược phẩm thuộc Y tế.","sector":"agri","keep":["Chứng từ nguồn nguyên liệu/nguồn hàng","Thông tin nhà cung cấp","Nhãn hàng hóa nếu đóng gói","Hồ sơ sản phẩm nếu tự đóng gói/đưa ra thị trường"]},
+  {"id":"bien_doi_gen","name":"Thực phẩm biến đổi gen","display":"Thực phẩm biến đổi gen thuộc phạm vi quản lý của ngành Nông nghiệp và Môi trường.","sector":"agri","keep":["Hồ sơ nguồn gốc sản phẩm/nguyên liệu","Nhãn và tài liệu liên quan theo quy định áp dụng"]},
+  {"id":"muoi","name":"Muối","display":"Muối biển, muối mỏ; muối tinh chế, chế biến hoặc phối trộn với các thành phần khác.","sector":"agri","keep":["Chứng từ nguồn hàng/nguyên liệu","Thông tin nhà cung cấp","Nhãn sản phẩm nếu bao gói"]},
+  {"id":"gia_vi","name":"Gia vị, xốt, tương, nước chấm","display":"Gia vị đơn chất/hỗn hợp có nguồn gốc động vật, thực vật; nước xốt và chế phẩm làm xốt; tương, nước chấm; quả Capsicum/Pimenta tươi, khô, xay/nghiền; trừ gia vị đi kèm mì/cháo ăn liền thuộc Công Thương.","sector":"agri","keep":["Chứng từ nguyên liệu/nguồn hàng","Thông tin nhà cung cấp","Nhãn/hồ sơ sản phẩm nếu bao gói"]},
+  {"id":"duong","name":"Đường và sản phẩm đường","display":"Đường mía/củ cải và sucroza tinh khiết; các loại đường khác, xirô đường, mật ong nhân tạo, đường caramen; mật thu được từ chiết xuất hoặc tinh chế đường.","sector":"agri","keep":["Chứng từ nguồn hàng/nguyên liệu","Thông tin nhà cung cấp","Nhãn sản phẩm nếu bao gói"]},
+  {"id":"che","name":"Chè và trà từ thực vật","display":"Chè tươi/chè chế biến có hoặc không pha hương liệu; các sản phẩm trà từ thực vật khác; trừ dạng nước giải khát và bánh, mứt, kẹo có chè thuộc Công Thương.","sector":"agri","keep":["Chứng từ nguồn hàng/nguyên liệu","Thông tin nhà cung cấp","Nhãn/hồ sơ sản phẩm nếu bao gói"]},
+  {"id":"ca_phe","name":"Cà phê và sản phẩm cà phê","display":"Cà phê hạt tươi/khô; chất chiết xuất, tinh chất, chất cô đặc; cà phê rang/chưa rang, bột chiết và sản phẩm chế biến có cà phê; trừ nước giải khát, bánh kẹo, mứt có cà phê thuộc Công Thương.","sector":"agri","keep":["Chứng từ nguồn hàng/nguyên liệu","Thông tin nhà cung cấp","Nhãn/hồ sơ sản phẩm nếu bao gói"]},
+  {"id":"ca_cao","name":"Ca cao và chế phẩm ca cao","display":"Hạt ca cao tươi/khô/rang; bột ca cao nhão, bơ/mỡ/dầu ca cao, bột ca cao; các chế phẩm ca cao dạng bột/đặc/lỏng; trừ nước giải khát, bánh kẹo, mứt có ca cao thuộc Công Thương.","sector":"agri","keep":["Chứng từ nguồn hàng/nguyên liệu","Thông tin nhà cung cấp","Nhãn/hồ sơ sản phẩm nếu bao gói"]},
+  {"id":"hat_tieu","name":"Hạt tiêu và Capsicum/Pimenta","display":"Hạt tiêu (Piper) tươi/khô/xay/nghiền và các quả thuộc chi Capsicum hoặc Pimenta tươi, khô, xay/nghiền.","sector":"agri","keep":["Chứng từ nguồn hàng","Thông tin nhà cung cấp","Nhãn/hồ sơ sản phẩm nếu bao gói"]},
+  {"id":"hat_dieu","name":"Hạt điều và sản phẩm từ hạt điều","display":"Hạt điều và các sản phẩm chế biến từ hạt điều; trừ bánh, mứt, kẹo có hạt điều thuộc Công Thương.","sector":"agri","keep":["Chứng từ nguồn hàng/nguyên liệu","Thông tin nhà cung cấp","Nhãn/hồ sơ sản phẩm nếu bao gói"]},
+  {"id":"nong_san_khac","name":"Nông sản thực phẩm khác","display":"Các loại hạt ăn được; măng, mộc nhĩ, nấm; sản phẩm từ đậu nành trừ dầu; vỏ/rễ/lá/thân/hoa ăn được; tổ yến và sản phẩm từ tổ yến; côn trùng dùng làm thực phẩm...; trừ dược liệu, thực phẩm chức năng thuộc Y tế.","sector":"agri","keep":["Chứng từ nguồn hàng","Thông tin nhà cung cấp","Ngày nhập/lô hàng","Nhãn/hồ sơ sản phẩm nếu bao gói"]},
+  {"id":"bao_goi_agri","name":"Dụng cụ, vật liệu bao gói/chứa đựng - NN&MT","display":"Dụng cụ, vật liệu bao gói, chứa đựng thực phẩm trong quá trình sản xuất, chế biến, kinh doanh thuộc lĩnh vực Nông nghiệp và Môi trường.","sector":"agri","keep":["Hồ sơ nguồn gốc vật liệu/dụng cụ","Tài liệu phù hợp quy chuẩn/tiêu chuẩn nếu áp dụng"]},
+  {"id":"nuoc_da_bao_quan","name":"Nước đá dùng bảo quản/chế biến - NN&MT","display":"Nước đá sử dụng để bảo quản, chế biến sản phẩm thuộc lĩnh vực được phân công quản lý của ngành Nông nghiệp và Môi trường.","sector":"agri","keep":["Hồ sơ nguồn nước/nước đá","Chứng từ mua nước đá nếu mua ngoài","Tài liệu vệ sinh/bảo quản"]},
+  {"id":"bia","name":"Bia","display":"Bia hơi, bia chai, bia lon.","sector":"trade","keep":["Chứng từ nguồn hàng/nguyên liệu","Thông tin nhà cung cấp","Nhãn/hạn sử dụng/điều kiện bảo quản"]},
+  {"id":"ruou","name":"Rượu, cồn và đồ uống có cồn","display":"Rượu vang không gas/có gas; rượu trái cây; rượu mùi; rượu cao độ; rượu trắng, vodka; đồ uống có cồn khác; không gồm rượu bổ thuộc ngành Y tế.","sector":"trade","keep":["Hóa đơn/chứng từ nguồn hàng/nguyên liệu","Thông tin nhà cung cấp","Nhãn và nguồn gốc rượu"],"other":"Ngoài ATTP, sản xuất/kinh doanh rượu có thể phát sinh thủ tục chuyên ngành riêng."},
+  {"id":"nuoc_giai_khat","name":"Nước giải khát","display":"Đồ uống đóng hộp (kể cả nước ép rau, quả); nước giải khát cần pha loãng; nước giải khát dùng ngay; không gồm nước khoáng, nước tinh khiết thuộc Y tế.","sector":"trade","keep":["Chứng từ nguồn hàng/nguyên liệu","Thông tin nhà cung cấp","Nhãn/hạn sử dụng/điều kiện bảo quản"]},
+  {"id":"sua_che_bien","name":"Sữa chế biến","display":"Sữa dạng lỏng thanh trùng/tiệt trùng; sữa lên men; sữa bột; sữa đặc; kem sữa; sữa đậu nành; bơ, pho mát và sản phẩm khác từ sữa chế biến; trừ thực phẩm bổ sung vi chất/thực phẩm chức năng thuộc Y tế.","sector":"trade","keep":["Chứng từ nguồn hàng/nguyên liệu","Thông tin nhà cung cấp","Nhãn/hạn sử dụng/điều kiện bảo quản"]},
+  {"id":"dau_thuc_vat","name":"Dầu thực vật","display":"Dầu vừng, cám gạo, đậu tương, lạc, ô liu, cọ, hướng dương, rum, hạt bông, dừa, hạt cọ, cải/mù tạt, lanh, thầu dầu và các loại dầu thực vật khác; trừ sản phẩm bổ sung vi chất/thực phẩm chức năng thuộc Y tế.","sector":"trade","keep":["Chứng từ nguồn hàng/nguyên liệu","Thông tin nhà cung cấp","Nhãn/hạn sử dụng/điều kiện bảo quản"]},
+  {"id":"bot_tinh_bot","name":"Bột, tinh bột và nguyên liệu tương tự","display":"Bột mì/meslin, bột ngũ cốc, bột khoai tây, malt, tinh bột mì/ngô/khoai tây/sắn..., inulin, gluten lúa mì; trừ sản phẩm bổ sung vi chất/thực phẩm chức năng thuộc Y tế.","sector":"trade","keep":["Chứng từ nguyên liệu/nguồn hàng","Thông tin nhà cung cấp","Nhãn/hạn sử dụng","Hồ sơ lô sản xuất nếu tự sản xuất"]},
+  {"id":"mi_bun_pho","name":"Sản phẩm từ bột nhào/tinh bột","display":"Sản phẩm từ bột nhào/tinh bột: spaghetti, macaroni, mì sợi, mì ăn liền, mì dẹt, cháo ăn liền, bánh đa, phở, bún, miến... và sản phẩm thay thế từ tinh bột sắn.","sector":"trade","keep":["Chứng từ nguyên liệu/nguồn hàng","Thông tin nhà cung cấp","Nhãn/hạn sử dụng","Hồ sơ lô sản xuất nếu tự sản xuất"]},
+  {"id":"banh_mi","name":"Bánh quy, bánh mì, bánh nướng, bánh gato","display":"Bánh quy ngọt/mặn; bánh bít cốt; bánh mì nướng và bánh nướng tương tự; bánh bột nhào; bánh mì giòn; bánh gato.","sector":"trade","keep":["Chứng từ nguyên liệu/nguồn hàng","Thông tin nhà cung cấp","Nhãn/hạn sử dụng","Hồ sơ sản xuất/lô hàng nếu tự sản xuất"]},
+  {"id":"keo_socola","name":"Kẹo, sô-cô-la, kẹo cao su","display":"Kẹo cứng/mềm có đường không chứa cacao; kẹo cao su; kẹo sô-cô-la các loại.","sector":"trade","keep":["Chứng từ nguyên liệu/nguồn hàng","Thông tin nhà cung cấp","Nhãn/hạn sử dụng","Hồ sơ sản xuất/lô hàng nếu tự sản xuất"]},
+  {"id":"mut_thach","name":"Mứt, thạch và sản phẩm bánh mứt kẹo khác","display":"Mứt, thạch trái cây, bột nghiền/bột nhão từ quả hoặc quả hạch; quả/quả hạch và phần ăn được của cây đã chế biến/bảo quản; các sản phẩm bánh, mứt, kẹo khác.","sector":"trade","keep":["Chứng từ nguyên liệu/nguồn hàng","Thông tin nhà cung cấp","Nhãn/hạn sử dụng","Hồ sơ sản xuất/lô hàng nếu tự sản xuất"]},
+  {"id":"bao_goi_trade","name":"Dụng cụ, vật liệu bao gói/chứa đựng - Công Thương","display":"Dụng cụ, vật liệu bao gói, chứa đựng thực phẩm trong quá trình sản xuất, chế biến, kinh doanh thuộc lĩnh vực Công Thương.","sector":"trade","keep":["Hồ sơ nguồn gốc vật liệu/dụng cụ","Tài liệu phù hợp quy chuẩn/tiêu chuẩn nếu áp dụng"]},
+  {"id":"health_medical_nutrition","name":"Thực phẩm dinh dưỡng y học, dùng cho chế độ ăn đặc biệt, trẻ dưới 36 tháng","display":"Thực phẩm dinh dưỡng y học; thực phẩm dùng cho chế độ ăn đặc biệt; sản phẩm dinh dưỡng dùng cho trẻ đến 36 tháng tuổi.","sector":"health","keep":[]},
+  {"id":"health_supplements_additives","name":"Thực phẩm bổ sung, phụ gia, chất hỗ trợ chế biến, vi chất","display":"Thực phẩm bổ sung; phụ gia thực phẩm; chất hỗ trợ chế biến thực phẩm; các vi chất bổ sung vào thực phẩm.","sector":"health","keep":[]},
+  {"id":"health_water_ice","name":"Nước uống đóng chai, nước khoáng thiên nhiên, nước đá dùng liền","display":"Nước uống đóng chai; nước khoáng thiên nhiên; nước đá dùng liền và nước đá dùng để chế biến thực phẩm; trừ nước đá dùng để bảo quản, chế biến sản phẩm thuộc ngành Nông nghiệp và Môi trường.","sector":"health","keep":[]},
+  {"id":"health_packaging","name":"Dụng cụ, vật liệu bao gói tiếp xúc trực tiếp với thực phẩm","display":"Dụng cụ, vật liệu bao gói, chứa đựng tiếp xúc trực tiếp với thực phẩm; trừ loại thuộc ngành Nông nghiệp và Môi trường/Công Thương được sản xuất trong cùng cơ sở và chỉ dùng cho sản phẩm của chính cơ sở đó.","sector":"health","keep":[]},
+  {"id":"health_other_food","name":"Sản phẩm thực phẩm khác không thuộc danh mục Công Thương hoặc NN&MT","display":"Các sản phẩm thực phẩm khác không được quy định tại danh mục sản phẩm/nhóm sản phẩm thuộc thẩm quyền quản lý của ngành Công Thương và ngành Nông nghiệp và Môi trường.","sector":"health","keep":[]},
+  {"id":"tap_hoa_hon_hop","name":"Cửa hàng tạp hóa/siêu thị bán nhiều nhóm thực phẩm","display":"Cửa hàng tạp hóa/siêu thị bán nhiều nhóm thực phẩm thuộc từ 02 ngành trở lên.","sector":"mixed","keep":["Hóa đơn/chứng từ theo từng nhà cung cấp","Danh mục nhà cung cấp và nhóm hàng","Nhãn/hạn sử dụng của hàng bao gói","Hồ sơ riêng đối với mặt hàng tươi sống hoặc mặt hàng có yêu cầu chuyên ngành"]}
+];
+
+let selectedProducts = new Set();
+let activeFilterSector = 'all';
+
+const sectorName = {
+  agri: 'Nông nghiệp và Môi trường',
+  trade: 'Công Thương',
+  mixed: 'Cơ sở thực phẩm hỗn hợp',
+  health: 'Y tế (Định hướng chuyển ngành Y tế)'
+};
+
+const sectorLabel = {
+  agri: '🌾 1.1. SẢN PHẨM/NHÓM SẢN PHẨM THUỘC NGÀNH NÔNG NGHIỆP VÀ MÔI TRƯỜNG',
+  trade: '🏭 1.2. SẢN PHẨM/NHÓM SẢN PHẨM THUỘC NGÀNH CÔNG THƯƠNG',
+  health: '🏥 1.3. SẢN PHẨM/NHÓM SẢN PHẨM THUỘC NGÀNH Y TẾ (Định hướng chuyển Y tế)',
+  mixed: '🏪 TRƯỜNG HỢP CƠ SỞ THỰC PHẨM HỖN HỢP'
+};
+
+const sectorOrder = ['agri', 'trade', 'health', 'mixed'];
+const agriCamketActivities = new Set(['small_initial', 'no_fixed', 'small_pre', 'small_retail', 'packaged_retail']);
+const clearlyProcessedAgriIds = new Set(['gio_cha', 'thuy_san_che_bien', 'rau_che_bien', 'gia_vi', 'duong', 'ca_phe', 'ca_cao', 'hat_dieu']);
+
+function esc(s) {
+  return String(s ?? '').replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+}
+
+/* =========================================================
+   3. SEARCH & FILTERING LOGIC
+   ========================================================= */
+function handleSearchInput() {
+  const searchInput = document.getElementById('searchProduct');
+  const clearBtn = document.getElementById('searchClearBtn');
+  if (searchInput && clearBtn) {
+    clearBtn.style.display = searchInput.value ? 'flex' : 'none';
+  }
+  renderProducts();
+}
+window.handleSearchInput = handleSearchInput;
+
+function clearSearch() {
+  const searchInput = document.getElementById('searchProduct');
+  const clearBtn = document.getElementById('searchClearBtn');
+  if (searchInput) searchInput.value = '';
+  if (clearBtn) clearBtn.style.display = 'none';
+  renderProducts();
+}
+window.clearSearch = clearSearch;
+
+function setFilterSector(sec, btnElement) {
+  activeFilterSector = sec;
+  document.querySelectorAll('.filter-pill').forEach(el => el.classList.remove('active'));
+  if (btnElement) btnElement.classList.add('active');
+  renderProducts();
+}
+window.setFilterSector = setFilterSector;
+
+function renderProducts() {
+  const searchInput = document.getElementById('searchProduct');
+  const productListEl = document.getElementById('productList');
+  if (!productListEl) return;
+
+  const query = (searchInput ? searchInput.value : '').toLowerCase().trim();
+  
+  let filtered = products.filter(p => {
+    const matchQuery = !query || p.name.toLowerCase().includes(query) || (p.display || '').toLowerCase().includes(query);
+    const matchSector = (activeFilterSector === 'all') || (p.sector === activeFilterSector);
+    return matchQuery && matchSector;
+  });
+
+  let html = '';
+  for (const sector of sectorOrder) {
+    let sl = filtered.filter(p => p.sector === sector);
+    if (!sl.length) continue;
+    
+    html += '<div class="sector-header">' + sectorLabel[sector] + '</div>';
+    sl.forEach((p, idx) => {
+      const isChecked = selectedProducts.has(p.id);
+      const numLabel = (sector === 'mixed') ? '★' : (idx + 1) + '.';
+      html += '<label class="product-card" title="' + esc(p.name) + '">' +
+        '<input type="checkbox" name="product" value="' + p.id + '" onchange="toggleProduct(\'' + p.id + '\', this.checked)" ' + (isChecked ? 'checked' : '') + '>' +
+        '<span class="prod-num">' + numLabel + '</span>' +
+        '<div style="flex:1">' +
+          '<span class="prod-title">' + esc(p.name) + '</span>' +
+          '<span class="prod-desc">' + esc(p.display || p.name) + '</span>' +
+        '</div>' +
+      '</label>';
+    });
+  }
+
+  if (!filtered.length) {
+    html = '<div style="grid-column: 1/-1; padding: 24px; text-align: center; color: var(--text-muted)">Không tìm thấy mặt hàng nào phù hợp với từ khóa "' + esc(query) + '".</div>';
+  }
+
+  productListEl.innerHTML = html;
+  updateSelectedSummary();
+}
+
+function toggleProduct(id, isChecked) {
+  if (isChecked) {
+    selectedProducts.add(id);
+  } else {
+    selectedProducts.delete(id);
+  }
+  updateSelectedSummary();
+  updateMixedVisibility();
+}
+window.toggleProduct = toggleProduct;
+
+function removeSingleProduct(id) {
+  selectedProducts.delete(id);
+  renderProducts();
+  updateMixedVisibility();
+}
+window.removeSingleProduct = removeSingleProduct;
+
+function resetSelectedProducts() {
+  selectedProducts.clear();
+  renderProducts();
+  updateMixedVisibility();
+}
+window.resetSelectedProducts = resetSelectedProducts;
+
+function updateSelectedSummary() {
+  const selectedBar = document.getElementById('selectedBar');
+  const countText = document.getElementById('selectedCountText');
+  const chipsContainer = document.getElementById('selectedChips');
+  
+  const ps = [...selectedProducts].map(id => products.find(x => x.id === id)).filter(Boolean);
+  
+  if (!selectedBar || !countText || !chipsContainer) return;
+
+  if (ps.length === 0) {
+    selectedBar.classList.add('hidden');
+    chipsContainer.innerHTML = '';
+  } else {
+    selectedBar.classList.remove('hidden');
+    countText.innerText = ps.length + ' mặt hàng / nhóm';
+    chipsContainer.innerHTML = ps.map(p => 
+      '<span class="chip">' +
+        esc(p.name) +
+        '<span class="chip-remove" onclick="removeSingleProduct(\'' + p.id + '\')" title="Bỏ chọn">×</span>' +
+      '</span>'
+    ).join('');
+  }
+}
+
+function selectedSectors() {
+  const ps = [...selectedProducts].map(id => products.find(x => x.id === id)).filter(Boolean);
+  const s = new Set();
+  for (const p of ps) {
+    if (p.sector === 'mixed') {
+      s.add('agri');
+      s.add('trade');
+    } else {
+      s.add(p.sector);
+    }
+  }
+  return s;
+}
+
+function updateMixedVisibility() {
+  const s = selectedSectors();
+  const mixedBox = document.getElementById('mixedOptions');
+  if (mixedBox) {
+    mixedBox.classList.toggle('hidden', !(s.size > 1 && !s.has('health')));
+  }
+}
+
+function syncRegIssuer() {
+  const entityType = document.getElementById('entityType');
+  const regIssuer = document.getElementById('regIssuer');
+  if (!entityType || !regIssuer) return;
+
+  const e = entityType.value;
+  if (e === 'enterprise') regIssuer.value = 'city';
+  else if (e === 'household') regIssuer.value = 'commune';
+  else if (e === 'individual') regIssuer.value = 'none';
+  else if (e === 'coop') regIssuer.value = 'unknown';
+  else if (e === 'unknown') regIssuer.value = 'unknown';
+}
+window.syncRegIssuer = syncRegIssuer;
+
+function hasClearlyProcessedAgri(ps) {
+  return ps.some(p => p.sector === 'agri' && clearlyProcessedAgriIds.has(p.id));
+}
+
+function bullet(items) {
+  return '<ul class="doc-list">' + items.map(x => '<li>' + x + '</li>').join('') + '</ul>';
+}
+
+function uniq(a) {
+  return [...new Set(a.filter(Boolean))];
+}
+
+function baseKeep(ps) {
+  return uniq([
+    'Bản cam kết / GCN / Chứng nhận hệ thống tương ứng với nhánh hoạt động của cơ sở',
+    'Giấy tờ đăng ký kinh doanh / đăng ký doanh nghiệp (nếu cơ sở thuộc diện có)',
+    'Thông tin chủ cơ sở / người đại diện pháp luật và địa chỉ địa điểm hoạt động',
+    ...ps.flatMap(p => p.keep || []),
+    'Biên bản kiểm tra ATTP, văn bản yêu cầu khắc phục và tài liệu chứng minh khắc phục (nếu có)'
+  ]);
+}
+
+function camketSubmit(sector) {
+  return sector === 'agri'
+    ? [
+        '02 bản Bản cam kết sản xuất, kinh doanh thực phẩm nông lâm thủy sản an toàn theo mẫu (cơ quan quản lý lưu 01 bản, cơ sở lưu 01 bản).',
+        'Theo Thông tư 17/2018/TT-BNNPTNT, việc ký Cam kết áp dụng đối với 05 nhóm cơ sở không thuộc diện cấp GCN; thời hạn ký Cam kết là 03 năm/lần.'
+      ]
+    : [
+        'Bản cam kết sản xuất, kinh doanh thực phẩm an toàn theo mẫu áp dụng của cơ quan quản lý.',
+        'Không tự ý bổ sung CCCD, hóa đơn, ảnh cơ sở... vào thành phần hồ sơ nộp nếu quy định tiếp nhận không yêu cầu.'
+      ];
+}
+
+function gcnSubmit(sector) {
+  if (sector === 'agri') {
+    return [
+      'Đơn đề nghị cấp GCN theo Phụ lục I Thông tư 17/2025/TT-BNNMT.',
+      'Bản sao Giấy chứng nhận đăng ký kinh doanh / ĐK doanh nghiệp.',
+      'Bản thuyết minh về cơ sở vật chất, trang thiết bị, dụng cụ bảo đảm điều kiện vệ sinh ATTP theo Phụ lục II Thông tư 17/2025/TT-BNNMT.',
+      'Giấy xác nhận đủ sức khỏe của chủ cơ sở và người trực tiếp sản xuất, kinh doanh thực phẩm do cơ sở y tế đủ điều kiện cấp.',
+      'Giấy xác nhận đã được tập huấn kiến thức về an toàn thực phẩm của chủ cơ sở và người trực tiếp sản xuất, kinh doanh.'
+    ];
+  }
+  return [
+    'Đơn đề nghị Mẫu 01a (Công Thương).',
+    'Thông tin đăng ký doanh nghiệp / kinh doanh theo cơ chế khai thác dữ liệu hiện hành.',
+    'Bản thuyết minh Mẫu 02a (sản xuất), Mẫu 02b (kinh doanh) hoặc cả hai nếu vừa sản xuất vừa kinh doanh.',
+    'Hồ sơ / danh sách khám sức khỏe theo quy định.',
+    'Giấy xác nhận tập huấn kiến thức an toàn thực phẩm.'
+  ];
+}
+
+function formButtons(branch, sector, a) {
+  if (branch === 'camket' && sector === 'agri') {
+    return '<a class="btn green" download href="downloads/A1_Cam_ket_ATTP_Nong_lam_thuy_san_Tung_Thien.docx">📥 TẢI BẢN CAM KẾT NN&MT (.DOCX)</a>';
+  }
+  if (branch === 'camket' && sector === 'trade') {
+    return '<a class="btn green" download href="downloads/A0_Cam_ket_ATTP_Cong_Thuong_Tung_Thien.docx">📥 TẢI BẢN CAM KẾT CÔNG THƯƠNG (.DOCX)</a>';
+  }
+  if (branch === 'gcn' && sector === 'agri') {
+    return '<a class="btn blue" download href="downloads/A2_Don_de_nghi_cap_GCN_ATTP_Nong_lam_thuy_san.docx">📥 TẢI ĐƠN ĐỀ NGHỊ (MẪU I)</a><a class="btn blue" download href="downloads/A3_Ban_thuyet_minh_ATTP_Nong_lam_thuy_san.docx">📥 TẢI BẢN THUYẾT MINH (MẪU II)</a>';
+  }
+  if (branch === 'gcn' && sector === 'trade') {
+    let b = '<a class="btn blue" download href="downloads/B1_Mau_01a_Don_de_nghi_cap_GCN_ATTP_Cong_Thuong.docx">📥 MẪU 01a (ĐƠN ĐỀ NGHỊ)</a>';
+    if (a === 'fixed_prod') {
+      b += '<a class="btn blue" download href="downloads/B2_Mau_02a_Thuyet_minh_co_so_SAN_XUAT_Cong_Thuong.docx">📥 MẪU 02a (SẢN XUẤT)</a>';
+    } else if (a === 'fixed_business') {
+      b += '<a class="btn blue" download href="downloads/B3_Mau_02b_Thuyet_minh_co_so_KINH_DOANH_Cong_Thuong.docx">📥 MẪU 02b (KINH DOANH)</a>';
+    } else {
+      b += '<a class="btn blue" download href="downloads/B2_Mau_02a_Thuyet_minh_co_so_SAN_XUAT_Cong_Thuong.docx">📥 MẪU 02a</a><a class="btn blue" download href="downloads/B3_Mau_02b_Thuyet_minh_co_so_KINH_DOANH_Cong_Thuong.docx">📥 MẪU 02b</a>';
+    }
+    return b;
+  }
+  return '';
+}
+
+function submissionLinks(branch, sector, pl, ri, e) {
+  const portal = 'https://dichvucong.hanoi.gov.vn/congdan';
+  if (branch === 'camket') {
+    return '<div class="field-hint" style="margin-top:8px"><b>Hình thức nộp Cam kết:</b> Cơ sở gửi/nộp qua đầu mối <b>UBND phường Tùng Thiện</b> (Số 66 đường Thanh Mỹ, TDP Thủ Trung, phường Tùng Thiện, TP Hà Nội). Hỗ trợ: <a href="tel:0986050942"><b>0986.050.942</b></a> hoặc <a href="tel:0975201489"><b>0975.201.489</b></a>.</div>';
+  }
+  if (branch === 'gcn' && sector === 'trade') {
+    let agency = (pl === 'one') ? 'UBND phường Tùng Thiện (nếu địa điểm cơ sở tại Tùng Thiện)' : 'Sở Công Thương Hà Nội';
+    return '<div style="margin-top:10px"><a class="btn blue" target="_blank" rel="noopener" href="' + portal + '">🌐 NỘP HỒ SƠ TRỰC TUYẾN DVC HÀ NỘI</a><div class="field-hint">Tại Hệ thống TTHC Hà Nội, tra cứu <b>mã TTHC: 2.000591</b> và chọn cơ quan tiếp nhận: <b>' + agency + '</b>.</div></div>';
+  }
+  if (branch === 'gcn' && sector === 'agri') {
+    let agency = (e === 'enterprise' || ri === 'city')
+      ? 'Sở Nông nghiệp và Môi trường Hà Nội'
+      : ((ri === 'commune' || ri === 'olddistrict') ? 'UBND phường Tùng Thiện (nếu cơ sở thuộc địa bàn phường)' : 'cơ quan được phân cấp sau khi xác định nơi cấp đăng ký');
+    return '<div style="margin-top:10px"><a class="btn blue" target="_blank" rel="noopener" href="' + portal + '">🌐 NỘP HỒ SƠ TRỰC TUYẾN DVC HÀ NỘI</a><div class="field-hint">Tại Hệ thống TTHC Hà Nội, tra cứu <b>mã TTHC: 2.001827</b> và chọn cơ quan tiếp nhận: <b>' + agency + '</b>.</div></div>';
+  }
+  return '';
+}
+
+function selfDeclarationBox(op) {
+  if (op === 'yes') {
+    return '<div class="card blue" style="margin-top:14px">' +
+      '<h3 style="margin:0 0 8px; color:var(--primary)">F. THỦ TỤC TỰ CÔNG BỐ SẢN PHẨM (NẾU THUỘC DIỆN)</h3>' +
+      '<p style="font-size:13.5px; margin:0 0 10px"><b>Khi nào cần:</b> Cơ sở trực tiếp sản xuất, đặt gia công hoặc đứng tên chịu trách nhiệm đưa <b>thực phẩm đã qua chế biến bao gói sẵn</b> ra thị trường theo Điều 4, Điều 5 Nghị định 15/2018/NĐ-CP.</p>' +
+      '<div class="two-cols">' +
+        '<div class="doc-card">' +
+          '<h3>Hồ sơ tự công bố gồm:</h3>' +
+          '<ul class="doc-list">' +
+            '<li>Bản tự công bố sản phẩm theo <b>Mẫu số 01 Phụ lục I Nghị định 15/2018/NĐ-CP</b>.</li>' +
+            '<li>Phiếu kết quả kiểm nghiệm ATTP trong thời hạn <b>12 tháng</b> tính đến ngày nộp hồ sơ, do phòng kiểm nghiệm đạt chuẩn ISO 17025 cấp.</li>' +
+          '</ul>' +
+        '</div>' +
+        '<div class="doc-card">' +
+          '<h3>Cách thức thực hiện:</h3>' +
+          '<ul class="doc-list">' +
+            '<li>Tự công bố trên phương tiện thông tin đại chúng / trang web hoặc niêm yết công khai tại trụ sở.</li>' +
+            '<li>Gửi 01 bản đến cơ quan quản lý nhà nước có thẩm quyền theo phân cấp (qua UBND phường Tùng Thiện).</li>' +
+            '<li>Ngay sau khi tự công bố, cơ sở được quyền sản xuất, kinh doanh và chịu trách nhiệm hoàn toàn về an toàn của sản phẩm.</li>' +
+          '</ul>' +
+        '</div>' +
+      '</div>' +
+      '<a class="btn blue" download href="downloads/D1_Mau_01_Ban_tu_cong_bo_san_pham_ND15.docx">📥 TẢI MẪU SỐ 01 - BẢN TỰ CÔNG BỐ (.DOCX)</a>' +
+    '</div>';
+  }
+  if (op === 'unknown') {
+    return '<div class="card notice" style="margin-top:14px">' +
+      '<h3 style="margin:0 0 6px; color:var(--accent-amber)">F. LƯU Ý VỀ TỰ CÔNG BỐ SẢN PHẨM</h3>' +
+      '<p style="font-size:13.5px; margin:0">Chưa xác định cơ sở có phải là đơn vị đứng tên chịu trách nhiệm đối với thực phẩm chế biến bao gói sẵn hay không. ' + helpContact() + '</p>' +
+    '</div>';
+  }
+  return '';
+}
+
+function helpContact() {
+  return 'Nếu cần hướng dẫn thêm, liên hệ Phòng Kinh tế, Hạ tầng và Đô thị phường Tùng Thiện: Đ/c Bùi Hồng Hà (0986.050.942) hoặc Đ/c Nguyễn Thị Hương Ly (0975.201.489).';
+}
+
+/* =========================================================
+   4. ROUTING & DECISION TREE ENGINE
+   ========================================================= */
+let lastCalculatedSummary = null;
+
+function route() {
+  const resultEl = document.getElementById('result');
+  const activityEl = document.getElementById('activity');
+  const entityTypeEl = document.getElementById('entityType');
+  const certEl = document.getElementById('cert');
+  const placesEl = document.getElementById('places');
+  const ownpackEl = document.getElementById('ownpack');
+  const regIssuerEl = document.getElementById('regIssuer');
+  const mixedLargestEl = document.getElementById('mixedLargest');
+  const mixedChoiceEl = document.getElementById('mixedChoice');
+
+  const ps = [...selectedProducts].map(id => products.find(x => x.id === id)).filter(Boolean);
+  const a = activityEl ? activityEl.value : '';
+  const e = entityTypeEl ? entityTypeEl.value : '';
+  const c = certEl ? certEl.value : 'no';
+  const pl = placesEl ? placesEl.value : 'one';
+  const op = ownpackEl ? ownpackEl.value : 'no';
+  const ri = regIssuerEl ? regIssuerEl.value : 'unknown';
+
+  if (!ps.length) {
+    resultEl.innerHTML = '<div class="result-box notice"><div class="result-badge-title">⚠️ CHƯA CHỌN MẶT HÀNG</div><p>Vui lòng tích chọn ít nhất một mặt hàng / nhóm sản phẩm ở <b>Bước 1</b> để thực hiện tra cứu.</p></div>';
+    scrollToResult();
+    return;
+  }
+  if (!a || !e) {
+    resultEl.innerHTML = '<div class="result-box notice"><div class="result-badge-title">⚠️ THIẾU THÔNG TIN HOẠT ĐỘNG</div><p>Vui lòng chọn <b>Hoạt động thực tế</b> và <b>Tư cách pháp lý của cơ sở</b> ở Bước 2.</p></div>';
+    scrollToResult();
+    return;
+  }
+
+  const secs = selectedSectors();
+  if (secs.has('health')) {
+    resultEl.innerHTML = '<div class="result-box danger">' +
+      '<div class="result-badge-title">🏥 SẢN PHẨM THUỘC THẨM QUYỀN QUẢN LÝ CỦA NGÀNH Y TẾ</div>' +
+      '<p>Mặt hàng bạn chọn thuộc thẩm quyền quản lý của <b>ngành Y tế</b>. Nhóm này nằm ngoài phạm vi hướng dẫn thủ tục của Sổ tay.</p>' +
+      '<p><b>Hướng xử lý:</b> Đề nghị liên hệ Trạm Y tế phường Tùng Thiện hoặc Trung tâm Y tế để được hướng dẫn chuyên ngành. Nếu cơ sở đồng thời kinh doanh mặt hàng Nông nghiệp/Công Thương, vui lòng bỏ chọn nhóm Y tế để tra cứu tiếp.</p>' +
+      '<p class="field-hint">' + helpContact() + '</p>' +
+    '</div>';
+    scrollToResult();
+    return;
+  }
+
+  if (a === 'unclear' || e === 'unknown' || c === 'unknown') {
+    resultEl.innerHTML = '<div class="result-box notice">' +
+      '<div class="result-badge-title">ℹ️ CẦN XÁC NHẬN THÊM THÔNG TIN</div>' +
+      '<p>Chưa đủ thông tin về loại hình hoạt động hoặc chứng chỉ hệ thống để định tuyến chính xác.</p>' +
+      '<p>' + helpContact() + '</p>' +
+    '</div>';
+    scrollToResult();
+    return;
+  }
+
+  let sector = (secs.size === 1) ? [...secs][0] : 'mixed';
+  if (sector === 'mixed') {
+    if (['small_retail', 'packaged_retail', 'fixed_business'].includes(a)) {
+      sector = 'trade';
+    } else if (a === 'fixed_prod') {
+      if (mixedLargestEl.value === 'unknown') {
+        resultEl.innerHTML = '<div class="result-box notice">' +
+          '<div class="result-badge-title">⚠️ CƠ SỞ SẢN XUẤT NHIỀU NHÓM MẶT HÀNG</div>' +
+          '<p>Vui lòng chọn nhóm sản phẩm nào có <b>sản lượng lớn nhất</b> tại mục bổ sung ở Bước 2 để định tuyến đúng ngành.</p>' +
+        '</div>';
+        scrollToResult();
+        return;
+      }
+      sector = mixedLargestEl.value;
+    } else if (a === 'fixed_both' || a === 'no_fixed') {
+      if (mixedChoiceEl.value === 'unknown') {
+        resultEl.innerHTML = '<div class="result-box notice">' +
+          '<div class="result-badge-title">⚠️ CƠ SỞ THỰC PHẨM HỖN HỢP</div>' +
+          '<p>Vui lòng chọn cơ quan chuyên ngành mà cơ sở lựa chọn để thực hiện TTHC tại mục bổ sung ở Bước 2.</p>' +
+          '<p>' + helpContact() + '</p>' +
+        '</div>';
+        scrollToResult();
+        return;
+      }
+      sector = mixedChoiceEl.value;
+    } else {
+      resultEl.innerHTML = '<div class="result-box notice"><div class="result-badge-title">CƠ SỞ HỖN HỢP - CẦN TƯ VẤN TRỰC TIẾP</div><p>' + helpContact() + '</p></div>';
+      scrollToResult();
+      return;
+    }
+  }
+
+  if (a === 'small_initial' && sector !== 'agri') {
+    resultEl.innerHTML = '<div class="result-box notice">' +
+      '<div class="result-badge-title">⚠️ CHỌN LẠI LOẠI HÌNH HOẠT ĐỘNG</div>' +
+      '<p>Loại hình "Sản xuất ban đầu nhỏ lẻ" chỉ áp dụng cho sản phẩm nông, lâm, thủy sản, không phù hợp với ngành ' + sectorName[sector] + '.</p>' +
+    '</div>';
+    scrollToResult();
+    return;
+  }
+
+  if (sector === 'agri' && a === 'small_pre' && hasClearlyProcessedAgri(ps)) {
+    resultEl.innerHTML = '<div class="result-box notice">' +
+      '<div class="result-badge-title">⚠️ CẦN PHÂN BIỆT "SƠ CHẾ" VÀ "CHẾ BIẾN"</div>' +
+      '<p>Bạn đang chọn mặt hàng có tính chất <b>chế biến</b> (giò chả, nem, mắm...) nhưng lại chọn loại hình "Sơ chế nhỏ lẻ".</p>' +
+      '<p>Nếu cơ sở trực tiếp chế biến tạo sản phẩm mới tại địa điểm cố định, vui lòng chọn lại mục: <b>"Sản xuất/chế biến tại địa điểm cố định"</b> để hệ thống định tuyến nhánh Cấp GCN theo quy định.</p>' +
+      '<p class="field-hint">' + helpContact() + '</p>' +
+    '</div>';
+    scrollToResult();
+    return;
+  }
+
+  let branch = '', why = '';
+  if (c === 'yes') {
+    branch = 'cert';
+    why = 'Cơ sở đã có chứng nhận hệ thống quản lý an toàn thực phẩm (GMP/HACCP/ISO 22000...) còn hiệu lực nên thuộc trường hợp được miễn cấp GCN theo quy định.';
+  } else if (sector === 'agri' && agriCamketActivities.has(a)) {
+    branch = 'camket';
+    why = 'Đối với ngành Nông nghiệp và Môi trường, Thông tư 17/2018/TT-BNNPTNT & TT 17/2024/TT-BNNPTNT xác định 05 nhóm này không thuộc diện cấp GCN (sản xuất ban đầu nhỏ lẻ, không có địa điểm cố định, sơ chế nhỏ lẻ, kinh doanh nhỏ lẻ, bán thực phẩm bao gói sẵn). Việc cơ sở là hộ kinh doanh hay cá nhân không làm thay đổi bản chất phân loại này.';
+  } else if (sector === 'agri') {
+    branch = 'gcn';
+    why = 'Đối với ngành Nông nghiệp và Môi trường, cơ sở sản xuất chế biến tại địa điểm cố định không thuộc 05 nhóm miễn bắt buộc phải thực hiện thủ tục cấp GCN đủ điều kiện ATTP theo Thông tư 17/2025/TT-BNNMT.';
+  } else if (['household', 'individual'].includes(e)) {
+    branch = 'camket';
+    why = 'Đối với ngành Công Thương, cơ sở hộ kinh doanh/cá nhân thuộc diện ký Bản cam kết an toàn thực phẩm theo phân cấp quản lý hiện hành tại địa phương.';
+  } else if (['small_initial', 'no_fixed', 'small_pre', 'small_retail', 'packaged_retail'].includes(a)) {
+    branch = 'camket';
+    why = 'Cơ sở thuộc nhóm hoạt động kinh doanh nhỏ lẻ/bao gói sẵn không thuộc diện cấp GCN theo thông tin đã khai; thực hiện ký Cam kết và duy trì điều kiện ATTP.';
+  } else {
+    branch = 'gcn';
+    why = (e === 'enterprise' && sector === 'trade')
+      ? 'Doanh nghiệp sản xuất, kinh doanh thực phẩm ngành Công Thương thuộc diện cấp Giấy chứng nhận đủ điều kiện ATTP theo Quyết định 230.'
+      : 'Cơ sở không thuộc nhóm miễn/không cấp GCN theo thông tin đã khai; cần thực hiện thủ tục cấp GCN tại cơ quan được phân cấp/ủy quyền.';
+  }
+
+  let submit = [], keep = baseKeep(ps), where = '', status = '', cls = '', after = [];
+  
+  if (branch === 'cert') {
+    status = 'MIỄN CẤP GCN (ĐÃ CÓ CHỨNG NHẬN HỆ THỐNG)';
+    cls = 'good';
+    submit = ['Bản sao chứng nhận GMP / HACCP / ISO 22000 / IFS / BRC / FSSC 22000 hoặc tương đương còn hiệu lực gửi cơ quan quản lý để theo dõi.'];
+    where = 'Thực hiện thông báo với cơ quan quản lý chuyên ngành theo phân cấp. ' + helpContact();
+    after = ['Theo dõi thời hạn và hiệu lực của chứng nhận hệ thống.', 'Duy trì điều kiện an toàn thực phẩm thực tế và chịu sự hậu kiểm của cơ quan nhà nước.'];
+  } else if (branch === 'camket') {
+    status = 'THỰC HIỆN KÝ BẢN CAM KẾT ATTP (KHÔNG CẤP GCN)';
+    cls = 'good';
+    submit = camketSubmit(sector);
+    where = 'Nộp tại Bộ phận Tiếp nhận & Trả kết quả TTHC - <b>UBND phường Tùng Thiện</b> (Số 66 đường Thanh Mỹ, TDP Thủ Trung, phường Tùng Thiện, TP Hà Nội). Hỗ trợ: Đ/c Bùi Hồng Hà (0986.050.942) hoặc Đ/c Nguyễn Thị Hương Ly (0975.201.489).';
+    after = (sector === 'agri')
+      ? ['Lưu 01 bản Cam kết tại cơ sở (ký định kỳ 03 năm/lần).', 'Lưu giữ hóa đơn, chứng từ nguồn gốc nguyên liệu để phục vụ truy xuất khi hậu kiểm.', 'Cam kết không thay thế cho GCN nhưng có giá trị pháp lý ràng buộc trách nhiệm của chủ cơ sở.']
+      : ['Lưu 01 bản Cam kết tại cơ sở.', 'Lưu giữ hóa đơn, chứng từ nguồn gốc hàng hóa.', 'Chịu sự kiểm tra, hậu kiểm định kỳ hoặc đột xuất của đoàn kiểm tra liên ngành.'];
+  } else if (branch === 'gcn') {
+    status = 'THỰC HIỆN THỦ TỤC CẤP GCN ĐỦ ĐIỀU KIỆN ATTP';
+    cls = 'blue';
+    submit = gcnSubmit(sector);
+    if (sector === 'trade') {
+      where = (pl === 'one')
+        ? 'Theo Quyết định 230: Cơ sở có địa điểm tại 01 xã/phường thực hiện thủ tục cấp GCN tại <b>UBND phường Tùng Thiện</b>.'
+        : 'Theo Quyết định 230: Cơ sở có địa điểm kinh doanh tại từ 02 xã/phường trở lên do <b>Sở Công Thương Hà Nội</b> giải quyết.';
+    } else {
+      if (ri === 'none') {
+        where = 'Hoạt động đã chọn thuộc diện cấp GCN ngành Nông nghiệp và Môi trường (yêu cầu bản sao ĐKKD). Nếu cơ sở thuộc diện bắt buộc đăng ký kinh doanh thì cần hoàn thiện ĐKKD trước khi nộp hồ sơ GCN. ' + helpContact();
+      } else if (e === 'enterprise' || ri === 'city') {
+        where = 'Doanh nghiệp có đăng ký do cấp Thành phố cấp: Thủ tục GCN Nông lâm thủy sản thuộc thẩm quyền giải quyết của <b>Sở Nông nghiệp và Môi trường Hà Nội</b> (không nộp tại UBND phường).';
+      } else if (ri === 'commune' || ri === 'olddistrict') {
+        where = 'Theo Phụ lục ủy quyền TTHC ngành NN&MT: Cơ sở có đăng ký do cấp xã/phường hoặc UBND huyện cấp trước 01/7/2025 do <b>Chủ tịch UBND phường Tùng Thiện</b> giải quyết.';
+      } else {
+        resultEl.innerHTML = '<div class="result-box notice"><div class="result-badge-title">⚠️ CẦN XÁC ĐỊNH NƠI CẤP ĐĂNG KÝ</div><p>Hãy chọn "Cơ quan cấp giấy đăng ký kinh doanh" ở Bước 2 để phân định đúng nơi nộp hồ sơ GCN.</p></div>';
+        scrollToResult();
+        return;
+      }
+    }
+    after = [
+      'Chuẩn bị cơ sở vật chất, trang thiết bị đúng theo Bản thuyết minh đã nộp.',
+      'Lưu toàn bộ hồ sơ đã nộp, chuẩn bị tiếp đoàn thẩm định thực tế tại cơ sở.',
+      'Khắc phục các nội dung chưa đạt (nếu có) trong thời hạn quy định sau thẩm định.'
+    ];
+  }
+
+  if (op === 'yes') {
+    keep = uniq([...keep, 'Bản tự công bố sản phẩm đã niêm yết/nộp cơ quan nhà nước', 'Phiếu kết quả kiểm nghiệm ATTP còn hiệu lực', 'Mẫu nhãn sản phẩm đang lưu hành']);
+  }
+  const extras = uniq([...ps.map(p => p.other)]);
+
+  const names = ps.map(p => p.name);
+  const displayNames = names.length <= 4 ? names.join('; ') : names.slice(0, 4).join('; ') + '; ... (+' + (names.length - 4) + ' mặt hàng khác)';
+
+  lastCalculatedSummary = {
+    status: status,
+    sectorTitle: sectorName[sector],
+    products: names.join(', '),
+    why: why,
+    submit: submit,
+    keep: keep,
+    where: where.replace(/<[^>]+>/g, ''),
+    ownpack: op
+  };
+
+  resultEl.innerHTML = '<div class="result-box ' + cls + '">' +
+    '<div class="result-badge-title">' + status + '</div>' +
+    '<div style="margin-bottom:12px">' +
+      '<span class="tag-pill">📦 Mặt hàng: ' + esc(displayNames) + '</span>' +
+      '<span class="tag-pill">🏛️ Ngành: ' + esc(sectorName[sector]) + '</span>' +
+    '</div>' +
+    
+    '<div class="card" style="background:#ffffff; margin:10px 0">' +
+      '<b style="color:var(--primary)">📋 Căn cứ phân loại:</b> ' + why +
+    '</div>' +
+
+    '<div class="two-cols">' +
+      '<div class="doc-card docA">' +
+        '<h3>A. GIẤY TỜ PHẢI GỬI/NỘP</h3>' +
+        bullet(submit) +
+        '<div class="field-hint" style="color:var(--accent-blue); font-weight:600; margin-top:8px">ℹ️ Chỉ các giấy tờ ở Mục A là thành phần hồ sơ nộp.</div>' +
+      '</div>' +
+      '<div class="doc-card docB">' +
+        '<h3>B. HỒ SƠ LƯU TẠI CƠ SỞ (HẬU KIỂM)</h3>' +
+        bullet(keep) +
+      '</div>' +
+    '</div>' +
+
+    '<div class="card" style="background:#ffffff">' +
+      '<h3 style="margin:0 0 6px; font-size:15px; color:var(--primary)">C. NƠI NỘP / TIẾP NHẬN HỒ SƠ</h3>' +
+      '<p style="margin:0; font-size:14px; line-height:1.45">' + where + '</p>' +
+      submissionLinks(branch, sector, pl, ri, e) +
+    '</div>' +
+
+    '<div class="card" style="background:#ffffff">' +
+      '<h3 style="margin:0 0 8px; font-size:15px; color:var(--primary)">D. BIỂU MẪU CẦN DÙNG</h3>' +
+      '<div class="btn-action-bar" style="margin-top:0">' +
+        formButtons(branch, sector, a) +
+      '</div>' +
+    '</div>' +
+
+    '<div class="card" style="background:#ffffff">' +
+      '<h3 style="margin:0 0 6px; font-size:15px; color:var(--primary)">E. CÁC VIỆC CẦN LÀM TIẾP THEO</h3>' +
+      bullet(after) +
+    '</div>' +
+
+    selfDeclarationBox(op) +
+    (extras.length ? '<div class="card notice"><h3>Việc khác cần lưu ý:</h3>' + bullet(extras) + '</div>' : '') +
+
+    '<div class="btn-action-bar no-print" style="margin-top:16px">' +
+      '<button class="btn blue" onclick="copyResultSummary()">📋 Sao chép tóm tắt kết quả (Gửi Zalo/SMS)</button>' +
+      '<button class="btn secondary" onclick="window.print()">🖨️ In / Lưu PDF kết quả</button>' +
+    '</div>' +
+  '</div>';
+
+  scrollToResult();
+}
+window.route = route;
+
+function scrollToResult() {
+  const resultEl = document.getElementById('result');
+  if (resultEl) {
+    setTimeout(() => {
+      resultEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, 100);
+  }
+}
+
+function resetLookup() {
+  selectedProducts.clear();
+  const searchProduct = document.getElementById('searchProduct');
+  const activity = document.getElementById('activity');
+  const entityType = document.getElementById('entityType');
+  const regIssuer = document.getElementById('regIssuer');
+  const cert = document.getElementById('cert');
+  const ownpack = document.getElementById('ownpack');
+  const places = document.getElementById('places');
+  const mixedLargest = document.getElementById('mixedLargest');
+  const mixedChoice = document.getElementById('mixedChoice');
+  const mixedOptions = document.getElementById('mixedOptions');
+  const result = document.getElementById('result');
+
+  if (searchProduct) searchProduct.value = '';
+  if (activity) activity.value = '';
+  if (entityType) entityType.value = '';
+  if (regIssuer) regIssuer.value = 'unknown';
+  if (cert) cert.value = 'no';
+  if (ownpack) ownpack.value = 'no';
+  if (places) places.value = 'one';
+  if (mixedLargest) mixedLargest.value = 'unknown';
+  if (mixedChoice) mixedChoice.value = 'unknown';
+  if (mixedOptions) mixedOptions.classList.add('hidden');
+  if (result) result.innerHTML = '';
+  
+  lastCalculatedSummary = null;
+  setFilterSector('all', document.querySelector('.filter-pill'));
+  renderProducts();
+}
+window.resetLookup = resetLookup;
+
+/* =========================================================
+   5. COPY TO CLIPBOARD & TOAST
+   ========================================================= */
+function copyResultSummary() {
+  if (!lastCalculatedSummary) {
+    showToast('⚠️ Chưa có kết quả tra cứu để sao chép!');
+    return;
+  }
+
+  const s = lastCalculatedSummary;
+  const text = [
+    '🏛️ [SỔ TAY ATTP PHƯỜNG TÙNG THIỆN]',
+    '----------------------------------',
+    '📌 KẾT QUẢ: ' + s.status,
+    '📦 Mặt hàng: ' + s.products,
+    '🏢 Ngành quản lý: ' + s.sectorTitle,
+    '📋 Căn cứ: ' + s.why,
+    '',
+    '📄 1. HỒ SƠ PHẢI GỬI/NỘP:',
+    ...s.submit.map(item => '  - ' + item),
+    '',
+    '📂 2. HỒ SƠ LƯU TẠI CƠ SỞ (HẬU KIỂM):',
+    ...s.keep.map(item => '  - ' + item),
+    '',
+    '📍 3. NƠI TIẾP NHẬN: ' + s.where,
+    '📞 Hotline hỗ trợ: 0986.050.942 (Đ/c Hà) - 0975.201.489 (Đ/c Ly)',
+    '----------------------------------',
+    'Tra cứu trực tuyến tại: https://attp.phuongtungthien.vn'
+  ].join('\n');
+
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(() => {
+      showToast('✅ Đã sao chép tóm tắt kết quả vào bộ nhớ tạm!');
+    }).catch(() => {
+      fallbackCopyText(text);
+    });
+  } else {
+    fallbackCopyText(text);
+  }
+}
+window.copyResultSummary = copyResultSummary;
+
+function fallbackCopyText(text) {
+  const ta = document.createElement('textarea');
+  ta.value = text;
+  ta.style.position = 'fixed';
+  ta.style.opacity = '0';
+  document.body.appendChild(ta);
+  ta.select();
+  try {
+    document.execCommand('copy');
+    showToast('✅ Đã sao chép tóm tắt kết quả!');
+  } catch(e) {
+    showToast('❌ Không thể sao chép tự động!');
+  }
+  document.body.removeChild(ta);
+}
+
+function showToast(msg) {
+  const toast = document.getElementById('toast');
+  if (!toast) return;
+  toast.innerText = msg;
+  toast.classList.add('show');
+  setTimeout(() => {
+    toast.classList.remove('show');
+  }, 2800);
+}
+
+/* =========================================================
+   6. EMBEDDED DOWNLOADS FALLBACK
+   ========================================================= */
+const EMBEDDED_FORMS = {
+  "A0_Cam_ket_ATTP_Cong_Thuong_Tung_Thien.docx": "UEsDBBQAAAAIAOQwKF2tUqWRlQEAAMoGAAATAAAAW0NvbnRlbnRfVHlwZXNdLnhtbLWVTU/bQBCG7/0Vli8+IHtDDxWq4nAocCyRGkSvm/U4Wdgv7UwC+ffMOolV0VCHBi6RnJn3fR7bsj2+fLYmW0NE7V1dnFejIgOnfKPdoi7uZjflRZEhSddI4x3UxQawuJx8Gc82ATDjsMM6XxKF70KgWoKVWPkAjietj1YSH8aFCFI9ygWIr6PRN6G8I3BUUurIJ+MraOXKUHb9zH93IvlDgEWe/dguJlada5sKuoE4mIlg8FVGhmC0ksRzsXbNK7NyZ1VxstvBpQ54xgtvENLkbcAud8tXM+oGsqmM9FNa3hJqheTtb2uEJrDT6AOeV/9uO6Dr21YraLxaWY5UfWnqg0gaevdDDpzrwIIpJ7MhXZQGmjK8j618hPfD9/cppY8kPvnYiF731NNNbcxVgMgPhjVVP7FSu0GPlskzOTf/cepDIn31oIRb2TlETn28RF89KIFAxHv48Q775mEF2hj4DIGu90j8vabldduComNMLJYpW/2VHaQRv5Fh+3v6C6erGUQ+wfzXp93lP8r3IqL7FE1eAFBLAwQUAAAACADkMChdeSZLQPgAAADeAgAACwAAAF9yZWxzLy5yZWxzrZLNSgMxEIDvPkXIJadutlVEpNleROhNpD7AmMzupm5+SKbavr1RRF1YFsEe5+/jY2bWm6Mb2CumbINXYlnVgqHXwVjfKfG0u1/cCJYJvIEheFTihFlsmov1Iw5AZSb3NmZWID4r3hPFWymz7tFBrkJEXyptSA6ohKmTEfQLdChXdX0t028Gb0ZMtjWKp6255Gx3ivg/tnRIYIBA6pBwEVOZTmQxFzikDklxE/RDSefPjqqQuZwWuvq7UGhbq/Eu6INDT1NeeCT0Bs28EsQ4Z7Q8p9G440fmLSQjzVd6zmZ13oNRf3DPHuwwsZfvWrWP2H0IydFbNu9QSwMEFAAAAAgA5DAoXYiGC1NpAQAA0QIAABEAAABkb2NQcm9wcy9jb3JlLnhtbJ2Sy07DMBBF93xF1E1WifMQCEVJKgHqikpIFIHYufY0NU1sy542zd/jpG1aoCt2Ht87x/NwPt03tbcDY4WShR+Hke+BZIoLWRX+22IW3PueRSo5rZWEwu/A+tPyJmc6Y8rAi1EaDAqwngNJmzFdTNaIOiPEsjU01IbOIZ24Uqah6EJTEU3ZhlZAkii6Iw0g5RQp6YGBHomTI5KzEam3ph4AnBGooQGJlsRhTM5eBNPYqwmDcuFsBHYarlpP4ujeWzEa27YN23Swuvpj8jF/fh1aDYTsR8VgUuacZSiwBjIc7Xb5BQwPATNAUZlSd7hWMuCK7XNycd/PdgNdqwy3hwwOlhmh0e2orECCoQjcW3beb8SlscfU1OLcLXMlgD90ZLgzsBP9tss4J5dhfpzdoQ7Hdz1nhwmdlPf08Wkxm5RJFKdBnARJukjSLL7Nouizf/9H/hnYHCv4N/EEGOpnDl4p03dD/vzC8htQSwMEFAAAAAgA5DAoXfTb2xfrAQAAbAQAABAAAABkb2NQcm9wcy9hcHAueG1snVTLbtswELz7KwRddIppB0FRGJKC1kHRQ90asJKct9TKIkqRBLkx4n59+YgVOYYv9Yk7szv7tMr710FmB7ROaFUVy/miyFBx3Qq1r4rH5tvN5yJzBKoFqRVWxRFdcV/Pyq3VBi0JdJlXUK7KeyKzYszxHgdwc08rz3TaDkDetHumu05wfND8ZUBF7Hax+MTwlVC12N6YUTBPiqsD/a9oq3mozz01R+P16lmWlQ0ORgJh/TMEy3mraSjZiEYXTSAbMWC98MxoBGoLe3T1smTpEaBnbVsXPNMjQOseLHDy0wz4xArkF2Ok4EB+0PVGcKud7ijbABeKtOuzIFOyqVeI8o3tkL9YQcegOTUD/UMojMnSI5VqYW/B9BGfWIHccZC49rOpO5AOS/YOBPo7Qtj8FkQq2kMHWh2Qk7aZE3+xym/z7Dc4DJOt8gNYAYry5PvmnbATlEBpHNm6ESR9ztE+RbHLsKtK4i6sIT2uxicklh37Yh8bK2Mp7lfn50PXWl1OW40VnzUaEXYl4YV+uQHlbycFlGs9GFBHdlriH/doGv0QLvFtMefg+XU9C+p3Bjh+uLMJHpftCWz9yYzLHoG4bN+XlT7NV98kO4ecF1V7bE+Rl8TbST+lT0e9vJsv/C8e8Amb+fMb/9X17B9QSwMEFAAAAAgA5DAoXaKDLVKrBwAAmT4AABEAAAB3b3JkL2RvY3VtZW50LnhtbO1bW2/bRhZ+319xoBengBxSl6q2ULtQlPUFqVVvrHT7So8ocdbkDEMOJatPCwTYYhEssNmnLvahUbPZpAWMddEuCkjI7gMN/w/+kz0zJCXZlRPFSgNblh7ImTmcwzPfucyFRx9/cujY0DY9n3K2tpS7rS+ByQhvUNZaW3pQ31heWQJfGKxh2JyZa0td01/6ZP03H3fKDU4Cx2QCkAPzyx2XrGUsIdyypvnEMh3Dv+1Q4nGfN8Vtwh2NN5uUmFqHew0tr+d0VXI9Tkzfx9dVDdY2/EzCzuHTcXMMkhbzur6CdcqGPH4pEXdNhsQm9xxDYNVrYQ/vIHCXkadrCLpPbSq6kldpyKa9lgk8Vk54LA/lkH3KKEC57djpw/x1z8aCJre0hzeNkHGXuwnkSjzNM20UmDPfou4It8tyQ6KVMnntgMcG23FzxdmUftczOngbMZxG/EbcybFjyV/PMadPoRHJYthjGhHOvjOVZNz4OpeDZhzc1mzYbno8cEfc6GzcttnBkBcGgrfhlehofGj+bMLsWYaLDuSQ8naLcc/Yt1EiRBykRWbWMTrt80ZX3l112fXkzXcNgp0BqSYqE7voGawYTWGiE5ZUxaZycPnisHI/kLyNQPCMJpn8gSChbdhrGYK+Y3qyVRu+Ir4k5Q3OhC9f4BOK6NepY/pQMztwnzsGky+wKsyfTDENX1R8avySqKTYV1eaiqLHrf6XaUO+FLcEaQPD6J2Imogn1netaPAcbLwQ2S5iajyct8OuOFfYrUyB3U7U//4B3In639agWtmBe1H/v3XYU/UvHkT9f9azcG+7tgV3P6vgtb4VDY6rsLsV9V/uQKUG9c/CP9ZmRP1agX4Obnoe9OIUoN+6YzCwwqfMgoPwpQPCMjm0Tx4x2I/6zxj40eAJFPTSqrZXrS//7tP6DrBW+LQLGBmEFfYQyY+AnTxyIK/n80CiwQtjRh3kV26cFvaiwTdQDX9CTOrW6fGphHUrfAq1aPB3+sFNsul3EUiq0eDr2iYC+LcKfBE+AgwUX29DFW//gtrm1snLCny+HQ3+VIdaZWcB7tuBe/JXtEmCU1z/yIVlqEeDH6DBsYRxuIdRxLXC/qxz3/UOABfjO00oWD77mxHJXP5tofRoyxJXBMnLrMBuq182maWwmE5TsphMVFhcuP0Q1oI+BaznlmWzmqU+TwBOFTf31HLqMIj6z0UWDiiGygY38Cpwy/ADwbgZ9b9zAFdjguNybBFBL70HuxceIaytaHBEyxCHA7glwu8ZkNMePAwQ4oeB0oYdvpp1cTVlfKWsISlmUySjuu4oy2MHBQ0O0/VM3/TaZma9nqKM24ZvNCBhD5gVfsvKcAbm6zroZHK57O99mNp82tWe3IVuUoydXSAYL79DkBgGzCMGJ09ws9rCzesrLEb9FwGI02PtzQ+PReCrYpuXschbOOjBEwrtaPAPOnS9D67KkGZzt/IEJ8pCfCZxTsEOVVPp6XEccKAhLxaP+j8TqMrjDHJ6jBARjElyly3J5Qleeb21n4bbOVb/lQm0N2ZOr6mNFEFvc2/SND4XI52sUaid9ujN0+giLrxTK6rizPtiuOLAy+T97c2ysIW1/UrWJo+dHxu4gKfR4JGzsLaFvb0Xe5Pbiz+DTeW5Bha/usn29d6NbV4tC0PYVww3q7g77dG5t6i5GN4FC+ksbBiH863BuRjbBeqD3y47BrXnWn+LZcG7NJmdqP+zUPlSrcUadGFsv/LJmzymEbj2DNRH4ueJxcVfim+ylb1Pa7vuprVeTU9oDikDYjhwEPX/J9K0AytejKpPZ115k2c6YY9AV5odUR/UZCYoV488GyUonMtbUHmjD4OYxWMMhSoTVGaD9VywMUYeifRdcbap8DhrlefZhme0zqmS56+AdZ4HbKqs402Lghf+B5wL5lNtbD6dNUXjugA5mw3W0KvRYcMfoU2VU/acLBAr7CMuIvyJKve3Ys9VV3m08RhnFg+93QKmnBP92Eu+k4577qymnJsqHenaq+COMuBRiGXyw9nJEwnoszRjVsTRT88n+fVSYS0a9hB4VAeqQX3BNoLspGQlfDIa/Bv0XNw5Ozp9P0uYrC+xbye3ROB9+/c4HNF1UyVgrTMcPJI/Nbo8EMNnmvTQbIyInB8gqUk9X1S5HTgMFZ1JW+7zTlK1jRFdTxsUWdUY37pjsMaw9nlcU11jXRQr6RpvXPRNjzZksYV3ZB+LXlzJrcYCTmzWzvQUMSsSXxPGZARJ49BIEPkwpxeScZMdI36QuylaZzrEdiMMT1xM3udCcOdiuqmWtxOJ2lAEbSS0mxKmHU9RX8lf5fGMBZYrkqH4ThZiZz6YjWXHvTG6XhEQ3jTzT5Wxci98lcWgGP4os3BwqsdI10oWA4jPX0Amak6a8RMD12K/1YbhzDeJ2PXwlZ5PG/dROH2jWlotbGTSpl2Zrq3rJb1UqKaNe9hJtRaKpVxJ/bvRbe19GVtpLrcq/6mMSGG5tFJIsnvdFtopKE9Zy6yWioqXTJaXPQqqGjuCTG9OthZqh5pSLdNoyNnwo5jY5FyMVVuBSDLL1dsIt6Uakz2hfEY1NziR4SuZP3epIChkoZQGyBgMVYz/ramN/lS+/n9QSwMEFAAAAAgA5DAoXW6AGxIyAQAAywQAABwAAAB3b3JkL19yZWxzL2RvY3VtZW50LnhtbC5yZWxzrZRBT4MwGIbv/grChZMUpm6LGeyiJrsqRq+lfIVG2pL2Q+XfW91kLEPigeP3Nn2fJ23TzfZT1t47GCu0SoI4jAIPFNOFUGUSPGcPl+vAs0hVQWutIAk6sME2vdg8Qk3R7bGVaKznSpRN/AqxuSXEsgoktaFuQLkVro2k6EZTkoayN1oCWUTRkphhh5+edHq7IvHNrrjyvaxr4D/dmnPB4E6zVoLCEQSx2NVgXSM1JWDi7+fQ9fhkHH/9B14KZrTVHEOm5YH8TVyNEl8EVvecA8Mz+GBpyuNm1mMARHe/Q5dDMqWwnFPhA/KnM4tBOCWymlOEa4UZzWs4avTRlMR6Tgl0ewcCP+M+jKcc4jkdWGtRy1dH6z3C8JgSgSAnbRZz2qhW5mDcSzja9NGvBDn5g9IvUEsDBBQAAAAIAOQwKF228EQXjy8AANVVBQAPAAAAd29yZC9zdHlsZXMueG1s7V1dk+JGsn2/v6KjX/zkbZCEAMfObgCSdhxhe72ese8zTTPT7NDQF2iP7V9/JSFAH1VSVVZKqpJyJmLXI0GllF91TlKV9fd//vGyvft9fThu9rt33wz/Nvjmbr1b7Z82u8/vvvn1Y/Dt5Ju742m5e1pu97v1u2/+XB+/+ec//ufvX787nv7cro934fd3x+9eVu/un0+n1+8eHo6r5/XL8vi3/et6F978tD+8LE/hPw+fH16Why9vr9+u9i+vy9PmcbPdnP58sAYD9z4Z5iAyyv7Tp81q7e1Xby/r3Sn+/sNhvQ1H3O+Oz5vX42W0ryKjfd0fnl4P+9X6eAzf+WV7Hu9ludldhxk6hYFeNqvD/rj/dPpb+DLJE8VDhV8fDuL/etne372svvv+825/WD5u1+/uw4Hu/xFq7mm/8taflm/b0zH65+HnQ/LP5F/x/wX73el49/W75XG12XwMpYYDvGzCsd7PdsfNfXhnvTyeZsfNMn3TT65F95+jDzK/uTqeUpfnm6fN/UMk9PhXePP35fbdvWVdriyO+Wvb5e7z5dp69+2vH9IPk7r0GI777n55+PbDLPriQ/JuD/k3fs3/Kxb8ulxtYjnLT6d16BehWaJBt5vQC++tsXv5xy9vkWqXb6d9IuQ1EZIe9qGg9NBdQuf5cPbh8O760w/71Zf104dTeOPdfSwrvPjr9z8fNvtD6Kfv7qfT5OKH9cvm/ebpab17dz+8fHD3vHla/+/zevfrcf10u/6fIPa1ZMTV/m13Oj9+/BDHJ/+P1fo18tzw7m4Z2eSn6Avb6NPHlJz462+b29OcL+Skxhf/7yJymNiLJeV5vYxi/G5YKWiKI8hijis1hK0+hKM+xEh9CFd9iLH6EBP1IabwIU771dn50l+3pxXfKHhR5TcKTlP5jYKPVH6j4BKV3yh4QOU3Cgav/EbBvpXfKJiz9BurZfzvwndGwj7wcXParisT0FAx1SVp/+7n5WH5+bB8fb6L5taClJIRPrw9nsQedaj2qB9Oh/3uc6UYy1IT47+8Pi+Pm2O1IEXVf4yAz92/DpunSlEjzjzDH/zn7XK1ft5vn9aHu4/rP06y3/9pf/fhjDKq7aqmhh82n59Pdx+e46RZKczlKL1q/B82x1P14JxXqRpcyIYuxy/5g/+4ftq8vVxUI4BGXFtRhFUtwgGKiAwg8gojlfEFnt8Fjh/ZWOT5xyrjCzz/RGV8u3p86UzjhbxVLLzG0rG72G/3h09vW+H0MJaO4KsIsVeQDuLr+EJJYiwdwZn0eTdbrULmJuKnCnlUQopCQpWQopxZJWQpp1gJWWq5VkKQdNL9Zf375njBt1LmPaawZuWD2RwNiGKL/7ztT9XA1FJk8d/vTuvdcX0nJs1WhI2Z+U7CxmoTn4QgtRlQQpDaVCghCD4nigtRnxwlZKnNkhKC1KZLCUE486YA/kKYNwWkIMybAlLQ5k0BWWjzZu0cRUKQGlmREISTvAUE4STv2nmMhCD15F0tBC95C8jCSd4CgnCSt4AgnOQtQG4RkreAFITkLSAFLXkLyEJL3gKycJK3gCCc5C0gCCd5CwjCSd4CgnCSd63VKHEheMlbQBZO8hYQhJO8BQThJG+nkeQtIAUheQtIQUveArLQkreALJzkLSAIJ3kLCMJJ3gKCcJK3gCCc5C0gSD15VwvBS94CsnCSt4AgnOQtIAgneY8aSd4CUhCSt4AUtOQtIAsteQvIwkneAoJwkreAIJzkLSAIJ3kLCMJJ3gKC1JN3tRC85C0gCyd5CwjCSd4CgnCSt9tI8haQgpC8BaSgJW8BWWjJW0AWTvIWEISTvAUE4SRvAUE4yVtAEE7yFhCknryrheAlbwFZOMlbQBBO8hYQJJ0bonW22/Wd8PLUIdKqBvH1sKrre88v+Mv60/qw3q0EVlIoCry8oYRExbXF8/3+y53Ywm6b4yDCojaP280+XmbzZ2Hscdmy5H8v7t6vr8vtciveC+Ifvma2C0XDxpvfwg+e/nwNx3tNr/Z5Oi83TxYNxx/8/um6rSf6cvQQd8kGquRy/KyJ1Pi/D8cw1JLPDAbBwp3awflTvA1Ssd6S7VHO9R/s7VGcbWbRivyX9fHup/XXu1/2L8t47VO8jYx557bnK38zftDUbjI3EX7ZABZrpUKPV81FllofCpp7Pl+ORT0uQ9f5946l1FAJXy7XzyMtnpfJ126Gv3ximmx4yDolwyK+O5zMsxY5LR+Pyf9fPhdlyvAZw3++7o/v7h13kqS/1GcOEcS7fmRqu4NEWZfxlCzNV/YqVMNylTze6u142r/E/p133JTS8iY437q7KTRnh2TnxXUxXLzvgmOVKovw1C/rTcF+f2J406fzZRlvOo9E3iTlTSml5U1wvqXqTUHKkPV7UzKLDJnZ6byjocqldus/TiKJKxJT6myASeTLev36Uyj/4fKPH0LTHx+yfvK4/rQ/hBpwJrF3XN0m/tj+7RS5yw+/b6+CBCaay67k5X9L9jNHN7n7mTPfvO1nji7f9jM/nv93cX6jVQRjL09pu6NgGrtm/NUY4ob+HmPb2+UIxUdAIyjMaJPLldT+6InqLBfq2+J6koXpSZaAJzGyVn3OlWzvrnKuoRHO5QST4dzjORcTHOVcSRkwhdq1ua5kY7qSbagrWd1wJUUncbhO4mA6iSPgJDeuqK3P2Lr6zOb8v2140IjrQSNMDxp1w4McfTwo4yWWYwfnH0EE8NA4QPAbl+s3LqbfuN3wm5E+flOSa5r3ojHXi8aYXjTuhhe5RniRM4j+5r3oFOri5kMfN1EjpTmGC024LjTBdKFJN1xorI8LKXCuAYNzDRB8acr1pSmmL0274UsTfXwJMR1hOVqmpMr5VYlZE827IKcBEsd9hmLuw3/uU9T0p+SZ46ZApT+H3cUfqarhVjv46XGbFNMft9/vIv/+mtS7z0/69Mfy/vLBxXq7/XF5/vT+lf/R7frT6Xx3OJgw7j/uT6f9C//7cYGeP8BD9mEeri/B1/fu7eVxfUh+y+T++hj3/iiq+9wTRFHTssnyp/2l8RLjgS63yt2zud9KcX5Bu1bv82/8/vJDAcbPaPFPEeXTAl9Z+lQzdKnUSxrYKjWwhWRgq2sGbqxaLmlOu9ScNpI57d6ZEwqxz4uK8vY4X8XA1vFIZcB6OADMPa/zp0MGF8QfjXpNJyuk/opw8N15kop+ZY3VflaaiCov4xfmOHsgMstFsnYRln1bbpOZVxtMnnGr4TicCAq6iJ7c4k4CV5XcSmgRdzlcXeQ2OVw/xGh8PbJw88vN0ZjOrJpYUhHB92E904ppFmcnqmu72Lx5rzcw0tVlsNKMBUHLIZ84/8dmW/zhPbmpR4JQ+dWr4CzDUQFrOAys4eDmgowVef6imhGyfsd3Ez2TgsZWZsd/RKlvDQDzRs31B6xKBUVr2Q4gqDdx+SMqXkQ7AAbVU7/sS8/3T3/GXZjz7xvdOPdnrnrVtMtehkNZXjmbDb2JV14SGFqZhWvqkZ15A65SVEP7qvYKHfEUAjVzcZ3a7ZWqV6qx3qB8SRq2qa/IOFnVWGf9J/uGJXrDcgZ+iaAmbyguNbu9VfViM9YrlK8qqzHwr3PdbYYYMmoOQ+SaQ/a9S7SJ5SP8ukOFjyAriD+FMmdOwHyp4i3padM+r2x4Xu4+R6dj3Sdr63Gn0egdi7k16fxe47vblhtMB6WQoZF3L2aS+N2rk0h97z4cTBppa3XW/bJgAAUEsBAhQDFAAAAAgA5DAoXa1SpZGVAQAAygYAABMAAAAAAAAAAAAAAIABAAAAAFtDb250ZW50X1R5cGVzXS54bWxQSwECFAMUAAAACADkMChdeSZLQPgAAADeAgAACwAAAAAAAAAAAAAAgAHGAQAAX3JlbHMvLnJlbHNQSwECFAMUAAAACADkMChdiIYLU2kBAADRAgAAEQAAAAAAAAAAAAAAgAHnAgAAZG9jUHJvcHMvY29yZS54bWxQSwECFAMUAAAACADkMChd9NvbF+sBAABsBAAAEAAAAAAAAAAAAAAAgAF/BAAAZG9jUHJvcHMvYXBwLnhtbFBLAQIUAxQAAAAIAOQwKF2igy1SqwcAAJk+AAARAAAAAAAAAAAAAACAAZgGAAB3b3JkL2RvY3VtZW50LnhtbFBLAQIUAxQAAAAIAOQwKF1ugBsSMgEAAMsEAAAcAAAAAAAAAAAAAACAAekNAAB3b3JkL19yZWxzL2RvY3VtZW50LnhtbC5yZWxzUEsBAhQDFAAAAAgA5DAoXbbwRBePLwAA1VUFAA8AAAAAAAAAAAAAAIABVQ8AAHdvcmQvc3R5bGVzLnhtbFBLAQIUAxQAAAAIAOQwKF1geYLTOTUAAHOvBgAaAAAAAAAAAAAAAACAARE/AAB3b3JkL3N0eWxlc1dpdGhFZmZlY3RzLnhtbFBLAQIUAxQAAAAIAOQwKF2jP0ZfvwMAAOcJAAARAAAAAAAAAAAAAACAAYJ0AAB3b3JkL3NldHRpbmdzLnhtbFBLAQIUAxQAAAAIAOQwKF3oWuVTAAEAALYBAAAUAAAAAAAAAAAAAACAAXB4AAB3b3JkL3dlYlNldHRpbmdzLnhtbFBLAQIUAxQAAAAIAOQwKF37OaBzYwIAAPsKAAASAAAAAAAAAAAAAACAAaJ5AAB3b3JkL2ZvbnRUYWJsZS54bWxQSwECFAMUAAAACADkMChdlEEiuMYGAAC7KgAAFQAAAAAAAAAAAAAAgAE1fAAAd29yZC90aGVtZS90aGVtZTEueG1sUEsBAhQDFAAAAAgA5DAoXZ6AOtenAAAABgEAABMAAAAAAAAAAAAAAIABLoMAAGN1c3RvbVhtbC9pdGVtMS54bWxQSwECFAMUAAAACADkMChdPsrl1b0AAAAnAQAAHgAAAAAAAAAAAAAAgAEGhAAAY3VzdG9tWG1sL19yZWxzL2l0ZW0xLnhtbC5yZWxzUEsBAhQDFAAAAAgA5DAoXbW7TE3hAAAAYgEAABgAAAAAAAAAAAAAAIAB/4QAAGN1c3RvbVhtbC9pdGVtUHJvcHMxLnhtbFBLAQIUAxQAAAAIAOQwKF2Q0IeJawMAAIkVAAASAAAAAAAAAAAAAACAARaGAAB3b3JkL251bWJlcmluZy54bWxQSwECFAMUAAAACADkMChdosjWZ70FAACEIAAAFwAAAAAAAAAAAAAAgAGxiQAAZG9jUHJvcHMvdGh1bWJuYWlsLmpwZWdQSwUGAAAAABEAEQBhBAAAo48AAAAA",
+  "A1_Cam_ket_ATTP_Nong_lam_thuy_san_Tung_Thien.docx": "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",
+  "A2_Don_de_nghi_cap_GCN_ATTP_Nong_lam_thuy_san.docx": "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",
+  "D1_Mau_01_Ban_tu_cong_bo_san_pham_ND15.docx": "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"
+};
+
+function generateWordDoc(title, contentHtml) {
+  var doc = [
+    '<!DOCTYPE html>',
+    '<html>',
+    '<head>',
+    '<meta charset="utf-8">',
+    '<title>' + title + '<\x2Ftitle>',
+    '<style>',
+    'body { font-family: "Times New Roman", serif; font-size: 13pt; line-height: 1.4; padding: 20px; }',
+    'h1, h2, h3 { text-align: center; }',
+    '.header-tbl { width: 100%; border: none; margin-bottom: 20px; }',
+    '.header-tbl td { vertical-align: top; border: none; text-align: center; font-size: 11pt; }',
+    'table.data-tbl { width: 100%; border-collapse: collapse; margin: 15px 0; }',
+    'table.data-tbl th, table.data-tbl td { border: 1px solid black; padding: 6px; }',
+    '<\x2Fstyle>',
+    '<\x2Fhead>',
+    '<body>',
+    '<table class="header-tbl">',
+    '<tr>',
+    '<td style="width:45%"><b>ỦY BAN NHÂN DÂN THÀNH PHỐ HÀ NỘI</b><br><b>UBND PHƯỜNG TÙNG THIỆN</b><\x2Ftd>',
+    '<td style="width:55%"><b>CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM</b><br><b>Độc lập - Tự do - Hạnh phúc</b><br>--------------------<\x2Ftd>',
+    '</tr>',
+    '<\x2Ftable>',
+    contentHtml.replace(/<\//g, '<\x2F'),
+    '<\x2Fbody>',
+    '<\x2Fhtml>'
+  ].join('\n');
+
+  var blob = new Blob(['\ufeff' + doc], { type: 'application/msword' });
+  return URL.createObjectURL(blob);
+}
+
+function downloadEmbeddedForm(filename) {
+  if (EMBEDDED_FORMS[filename]) {
+    try {
+      const binary = atob(EMBEDDED_FORMS[filename]);
+      const bytes = new Uint8Array(binary.length);
+      for (let i = 0; i < binary.length; i++) bytes[i] = binary.charCodeAt(i);
+      const blob = new Blob([bytes], { type: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document' });
+      const url = URL.createObjectURL(blob);
+      triggerDownload(url, filename);
+      setTimeout(() => URL.revokeObjectURL(url), 2000);
+      return true;
+    } catch(e) {
+      console.error('Lỗi base64:', e);
+    }
+  }
+
+  // Dynamic template generator fallback
+  let docContent = '';
+  let docTitle = filename;
+  
+  if (filename.includes('A3_Ban_thuyet_minh')) {
+    docTitle = 'BẢN THUYẾT MINH CƠ SỞ VẬT CHẤT TRANG THIẾT BỊ ATTP (NN&MT)';
+    docContent = '<h2 style="text-align:center">BẢN THUYẾT MINH<br>VỀ CƠ SỞ VẬT CHẤT, TRANG THIẾT BỊ, DỤNG CỤ BẢO ĐẢM ĐIỀU KIỆN VỆ SINH AN TOÀN THỰC PHẨM</h2>' +
+      '<p style="text-align:center; font-style:italic">(Ban hành kèm theo Thông tư số 17/2025/TT-BNNMT)</p>' +
+      '<p><b>1. Tên cơ sở:</b> ............................................................................................................</p>' +
+      '<p><b>2. Địa chỉ hoạt động:</b> ....................................................................................................</p>' +
+      '<p><b>3. Ngành nghề / Mặt hàng sản xuất, chế biến:</b> .........................................................</p>' +
+      '<p><b>4. Thực trạng cơ sở vật chất, nhà xưởng:</b> ................................................................</p>' +
+      '<p><b>5. Trang thiết bị, dụng cụ chế biến, bảo quản:</b> ......................................................</p>' +
+      '<p><b>6. Nguồn nước sử dụng trong sản xuất:</b> .....................................................................</p>' +
+      '<p><b>7. Quy trình xử lý chất thải:</b> .........................................................................................</p>' +
+      '<table style="width:100%; margin-top:30px; border:none">' +
+        '<tr>' +
+          '<td style="width:50%"></td>' +
+          '<td style="text-align:center; width:50%">' +
+            '<i>Tùng Thiện, ngày ..... tháng ..... năm 202...</i><br>' +
+            '<b>ĐẠI DIỆN CƠ SỞ</b><br>' +
+            '<i>(Ký, ghi rõ họ tên và đóng dấu nếu có)</i>' +
+          '</td>' +
+        '</tr>' +
+      '</table>';
+  } else if (filename.includes('B1_Mau_01a')) {
+    docTitle = 'MẪU 01a - ĐƠN ĐỀ NGHỊ CẤP GCN ATTP CÔNG THƯƠNG';
+    docContent = '<h2 style="text-align:center">ĐƠN ĐỀ NGHỊ<br>CẤP GIẤY CHỨNG NHẬN CƠ SỞ ĐỦ ĐIỀU KIỆN AN TOÀN THỰC PHẨM</h2>' +
+      '<p style="text-align:center"><b>Kính gửi:</b> UBND phường Tùng Thiện / Sở Công Thương Hà Nội</p>' +
+      '<p><b>1. Tên cơ sở:</b> ............................................................................................................</p>' +
+      '<p><b>2. Tên chủ cơ sở / Người đại diện:</b> .................................... Số CCCD: ...........................</p>' +
+      '<p><b>3. Địa chỉ địa điểm sản xuất, kinh doanh:</b> ................................................................</p>' +
+      '<p><b>4. Giấy chứng nhận ĐKKD / ĐKDN số:</b> ....................... do ......................... cấp ngày ......</p>' +
+      '<p><b>5. Mặt hàng sản xuất, kinh doanh:</b> ...........................................................................</p>' +
+      '<p>Đề nghị cơ quan có thẩm quyền xem xét, thẩm định và cấp Giấy chứng nhận cơ sở đủ điều kiện an toàn thực phẩm theo quy định.</p>' +
+      '<table style="width:100%; margin-top:30px; border:none">' +
+        '<tr>' +
+          '<td style="width:50%"></td>' +
+          '<td style="text-align:center; width:50%">' +
+            '<i>Tùng Thiện, ngày ..... tháng ..... năm 202...</i><br>' +
+            '<b>CHỦ CƠ SỞ</b><br>' +
+            '<i>(Ký, ghi rõ họ tên)</i>' +
+          '</td>' +
+        '</tr>' +
+      '</table>';
+  } else if (filename.includes('B2_Mau_02a')) {
+    docTitle = 'MẪU 02a - BẢN THUYẾT MINH CƠ SỞ SẢN XUẤT CÔNG THƯƠNG';
+    docContent = '<h2 style="text-align:center">BẢN THUYẾT MINH CƠ SỞ VẬT CHẤT TRANG THIẾT BỊ<br>(Dành cho cơ sở sản xuất thực phẩm ngành Công Thương)</h2>' +
+      '<p><b>1. Tên cơ sở:</b> ............................................................................................................</p>' +
+      '<p><b>2. Địa chỉ sản xuất:</b> ...................................................................................................</p>' +
+      '<p><b>3. Bố trí dây chuyền sản xuất:</b> ....................................................................................</p>' +
+      '<p><b>4. Danh mục máy móc, thiết bị sản xuất:</b> ................................................................</p>';
+  } else if (filename.includes('B3_Mau_02b')) {
+    docTitle = 'MẪU 02b - BẢN THUYẾT MINH CƠ SỞ KINH DOANH CÔNG THƯƠNG';
+    docContent = '<h2 style="text-align:center">BẢN THUYẾT MINH CƠ SỞ VẬT CHẤT TRANG THIẾT BỊ<br>(Dành cho cơ sở kinh doanh thực phẩm ngành Công Thương)</h2>' +
+      '<p><b>1. Tên cơ sở:</b> ............................................................................................................</p>' +
+      '<p><b>2. Địa điểm kinh doanh:</b> .............................................................................................</p>' +
+      '<p><b>3. Diện tích và điều kiện bảo quản hàng hóa:</b> ........................................................</p>';
+  } else {
+    docTitle = filename.replace(/\.[^/.]+$/, "");
+    docContent = '<h2 style="text-align:center">' + docTitle + '</h2>' +
+      '<p><b>Cơ sở:</b> ...................................................................................................................</p>' +
+      '<p><b>Địa chỉ:</b> ...................................................................................................................</p>' +
+      '<p><b>Nội dung:</b> .................................................................................................................</p>';
+  }
+
+  const generatedUrl = generateWordDoc(docTitle, docContent);
+  triggerDownload(generatedUrl, filename.endsWith('.docx') || filename.endsWith('.doc') ? filename : filename + '.doc');
+  setTimeout(() => URL.revokeObjectURL(generatedUrl), 2000);
+  return true;
+}
+window.downloadEmbeddedForm = downloadEmbeddedForm;
+
+function triggerDownload(url, filename) {
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = filename;
+  a.style.display = 'none';
+  document.body.appendChild(a);
+  a.click();
+  setTimeout(() => a.remove(), 1000);
+}
+
+document.addEventListener('click', function(ev) {
+  const a = ev.target.closest('a');
+  if (!a) return;
+  const href = a.getAttribute('href') || '';
+  if (!href.startsWith('downloads/')) return;
+  
+  const filename = decodeURIComponent(href.split('/').pop());
+  ev.preventDefault();
+  downloadEmbeddedForm(filename);
+});
+
+// Initialize on DOM load
+document.addEventListener('DOMContentLoaded', () => {
+  renderProducts();
+});
+renderProducts();
+</script>
+
+</body>
+</html>
