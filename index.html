@@ -10,6 +10,12 @@
   <meta property="og:description" content="Tra cứu thủ tục ATTP chuẩn xác, nhanh chóng theo mặt hàng và loại hình hoạt động cơ sở.">
   <meta property="og:type" content="website">
 
+  <!-- Favicon / Logo -->
+  <link rel="icon" type="image/png" sizes="192x192" href="favicon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="logo_tungthien.png">
+  <link rel="shortcut icon" href="favicon.ico">
+  <link rel="apple-touch-icon" href="favicon.png">
+
   <!-- Google Fonts: Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -103,15 +109,27 @@
     .header-badge {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
+      gap: 7px;
       background: rgba(255, 255, 255, 0.18);
       backdrop-filter: blur(8px);
-      padding: 4px 12px;
+      padding: 4px 12px 4px 6px;
       border-radius: var(--radius-full);
-      font-size: 12px;
+      font-size: 12.5px;
       font-weight: 600;
       letter-spacing: 0.3px;
       margin-bottom: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+    .header-badge-logo {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      object-fit: cover;
+      background: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.6);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+      flex-shrink: 0;
+      display: block;
     }
     .header h1 {
       font-size: 24px;
@@ -768,7 +786,10 @@
 <div class="app-container">
   <!-- Header -->
   <header class="header">
-    <div class="header-badge">🏛️ UBND PHƯỜNG TÙNG THIỆN • TP HÀ NỘI</div>
+    <div class="header-badge">
+      <img src="logo_tungthien.png" alt="Logo UBND phường Tùng Thiện" class="header-badge-logo">
+      <span>UBND PHƯỜNG TÙNG THIỆN • TP HÀ NỘI</span>
+    </div>
     <h1>Sổ tay số ATTP phường Tùng Thiện</h1>
     <p class="header-sub">Hệ thống tra cứu thẩm quyền, thủ tục hành chính, cam kết ATTP & tự công bố theo Quyết định 53/2025/QĐ-UBND</p>
     <div class="header-created">Được xây dựng từ tháng 1/2026</div>
