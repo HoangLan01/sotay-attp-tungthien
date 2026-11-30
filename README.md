@@ -8,9 +8,13 @@
 ## 🏛️ Đơn vị chủ quản
 * **Cơ quan:** Ủy ban nhân dân phường Tùng Thiện - TP Hà Nội
 * **Địa chỉ:** Số 66 đường Thanh Mỹ, TDP Thủ Trung, phường Tùng Thiện, TP Hà Nội
-* **Đầu mối chuyên môn:** Phòng Kinh tế, Hạ tầng và Đô thị phường Tùng Thiện
-  * Đ/c Bùi Hồng Hà - Phó trưởng phòng: 0986.050.942
-  * Đ/c Nguyễn Thị Hương Ly - Chuyên viên: 0975.201.489
+* **Đầu mối chuyên môn:**
+  * **Phòng Kinh tế (Lĩnh vực Công Thương):**
+    * Đ/c Bùi Hồng Hà - Phó trưởng phòng: 0986.050.942
+    * Đ/c Nguyễn Thị Hương Ly - Chuyên viên: 0975.201.489
+  * **Phòng Hạ tầng, Đô thị và Môi trường (Lĩnh vực Nông nghiệp & Môi trường):**
+    * Đ/c Vũ Thị Phương - Phó Trưởng phòng: 0987.902.276
+    * Đ/c Nguyễn Thị Thanh Vân - Chuyên viên: 0979.577.391
 
 ---
 
